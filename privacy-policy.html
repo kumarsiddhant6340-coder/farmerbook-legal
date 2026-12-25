@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — FarmerBook: Bikri Hisab</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; margin: 0; background: #f4f8f3; color: #1b2b1d; line-height: 1.65; }
+    header { background: #1f6b3a; color: #fff; padding: 28px 20px; text-align: center; }
+    main { max-width: 820px; margin: 24px auto; padding: 0 20px 48px; }
+    .card { background: #fff; border: 1px solid #d7e5d6; border-radius: 14px; padding: 22px; margin-bottom: 18px; }
+    h2 { color: #1f6b3a; margin-top: 0; }
+    h3 { margin-bottom: 6px; }
+    a { color: #1f6b3a; }
+    .tag { display: inline-block; background: #e3f1e5; color: #1f6b3a; padding: 2px 10px; border-radius: 999px; font-size: 13px; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Privacy Policy — FarmerBook: Bikri Hisab</h1>
+    <p>Package: <code>in.farmerbook.app</code> · Last updated: December 2026</p>
+  </header>
+  <main>
+    <div class="card">
+      <span class="tag">English</span>
+      <h2>1. Overview</h2>
+      <p>FarmerBook is an Android record-keeping app for farmers and produce traders. <strong>We do not operate any central database or backend server.</strong> Your sales (Bilti), expenses (Kharcha), stock records, and optional photos are stored strictly in <strong>your own Google Drive and Google Sheet</strong>.</p>
+
+      <h3>2. Data &amp; Google Account Information</h3>
+      <ul>
+        <li><strong>Google Sign-In:</strong> Used only to identify your account on your device (Google account ID, email address, and display name).</li>
+        <li><strong>Google Drive Scope (<code>drive.file</code> only):</strong> The app requests only the minimum <code>https://www.googleapis.com/auth/drive.file</code> permission. FarmerBook can access only the spreadsheet and photo folders that FarmerBook itself creates in your Google Drive. It cannot read, modify, or delete your other Drive files.</li>
+        <li><strong>Business &amp; Financial Records:</strong> Bilti, parties, farms, crops, expenses, stock logs, and optional business name/logo are stored directly in your Drive Sheet and locally cached on your phone for offline use.</li>
+        <li><strong>Photos:</strong> Selected exclusively via the Android system Photo Picker (zero broad storage permissions). Compressed images (max 1600px JPEG) are uploaded directly to your own Google Drive folder. By default, uploads work on both Wi-Fi and mobile data, with a Settings switch for Wi-Fi-only uploads (default OFF).</li>
+      </ul>
+
+      <h3>3. Permissions Used</h3>
+      <ul>
+        <li><strong>Internet &amp; Network State:</strong> Required to sync records and photos with your Google Sheet and Drive.</li>
+        <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>, optional):</strong> Used only if you manually enable low-stock alerts in Settings (default OFF).</li>
+        <li><strong>No broad storage or camera permissions:</strong> FarmerBook does not request <code>READ_MEDIA_IMAGES</code>, <code>READ_EXTERNAL_STORAGE</code>, or <code>CAMERA</code>.</li>
+      </ul>
+
+      <h3>4. Ads, Analytics &amp; Data Sharing</h3>
+      <p>FarmerBook contains <strong>zero advertisements, zero analytics SDKs, zero Firebase services, and zero third-party trackers</strong>. Your data is never sold, rented, or sent to the developer.</p>
+
+      <h3>5. Local Storage, Security &amp; Retention</h3>
+      <ul>
+        <li>Offline cache and pending sync queue are stored in app-private storage (Room database &amp; private files).</li>
+        <li>Session metadata and short-lived access tokens are encrypted on your device using Android Keystore AES/GCM.</li>
+        <li>Rows marked as Trash (<code>KACHRA</code>) inside the app are never automatically deleted from your Google Sheet.</li>
+        <li>Backup copies created from Settings are tagged separately as <code>BACKUP</code>; FarmerBook never writes to backup copies.</li>
+      </ul>
+
+      <h3>6. Your Control &amp; Account Deletion</h3>
+      <p>You can sign out, delete all local app data, optionally move FarmerBook's Drive Sheet/folders to Google Drive Trash (default is to keep them), and revoke Google access anytime via <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. See our <a href="account-deletion.html">Account Deletion page</a> for full steps.</p>
+
+      <h3>7. Contact</h3>
+      <p>If you have questions about this policy, email us at <a href="mailto:kumarsiddhant6340@gmail.com">kumarsiddhant6340@gmail.com</a>.</p>
+    </div>
+
+    <div class="card">
+      <span class="tag">Hinglish</span>
+      <h2>1. Seedhi baat</h2>
+      <p><strong>FarmerBook</strong> kisanon aur mandi vyapariyon ke liye bahi-khata app hai. <strong>Hamara koi server ya central database nahi hai.</strong> Aapki bilti, kharcha, stock aur photo seedhe <strong>aapke apne Google Drive aur Google Sheet</strong> me rehte hain.</p>
+
+      <h3>2. App kaun si jankari use karti hai</h3>
+      <ul>
+        <li><strong>Google Login:</strong> Sirf aapke phone par aapki pehchan (Google ID, email, naam) ke liye.</li>
+        <li><strong>Sirf <code>drive.file</code> ijazat:</strong> App sirf wahi Google Sheet aur Photo folder dekh sakti hai jo khud FarmerBook ne aapke Drive me banaye hain. Aapki baaki Drive files app nahi padh sakti.</li>
+        <li><strong>Hisaab aur photo:</strong> Offline chalane ke liye data phone me app-private cache (Room database) me rehta hai. Photo sirf Android Photo Picker se li jati hai (gallery ki poori permission nahi maangi jati). Photo seedhe aapke Drive folder me jati hai (default: Wi-Fi + mobile data; Settings me "Sirf Wi-Fi par photo bhejo" switch default OFF hai).</li>
+      </ul>
+
+      <h3>3. Koi ads ya tracking nahi</h3>
+      <p>App me <strong>koi ad, koi Firebase, koi analytics ya tracking SDK nahi hai</strong>. Aapka data kisi ko becha ya bheja nahi jata.</p>
+
+      <h3>4. Suraksha aur Data hatana</h3>
+      <ul>
+        <li>Session aur token phone par Android Keystore AES/GCM se surakshit (encrypted) rehte hain.</li>
+        <li><code>KACHRA</code> wali row aapki Sheet se apne aap kabhi nahi hatayi jati.</li>
+        <li>Backup copy par alag se <code>BACKUP</code> nishaan rehta hai; app uspar kabhi nahi likhti.</li>
+        <li>Settings se aap kabhi bhi logout ya <strong>Account delete</strong> kar sakte hain. Phone ka data saaf hone ke baad app alag se poochti hai ki Drive ki Sheet/photo rehne dein (default) ya Trash me daalein. Poori jankari ke liye <a href="account-deletion.html">Account Deletion page</a> dekhein.</li>
+      </ul>
+
+      <h3>5. Sampark</h3>
+      <p>Kisi bhi sawaal ke liye email karein: <a href="mailto:kumarsiddhant6340@gmail.com">kumarsiddhant6340@gmail.com</a></p>
+    </div>
+
+    <p><a href="index.html">← Back to FarmerBook Home</a> · <a href="account-deletion.html">Account Deletion →</a></p>
+  </main>
+</body>
+</html>
