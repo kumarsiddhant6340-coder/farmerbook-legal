@@ -1,0 +1,6 @@
+{
+  "name": "FarmerBook",
+  "description": "Kisan aur phal/sabzi vyapari ke liye bikri, kharcha aur stock hisaab — seedha aapke Google Drive aur Sheet me.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

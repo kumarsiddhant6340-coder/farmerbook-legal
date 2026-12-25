@@ -1,0 +1,556 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App identity -->
+    <string name="app_name">FarmerBook</string>
+    <string name="play_store_title">FarmerBook: Bikri Hisab</string>
+    <string name="app_tagline">Sales, Expenses &amp; Stock — In Your Google Drive</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_app_logo">FarmerBook ledger and leaf logo</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_search">Search</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_add_bilti">Add new bilti</string>
+    <string name="cd_pick_date">Pick date</string>
+    <string name="cd_remove_line">Remove line</string>
+    <string name="cd_remove_maal">Remove crop card</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_lang_title">Choose your language</string>
+    <string name="onboarding_lang_subtitle">You can change this anytime in Settings. Default is Hinglish.</string>
+    <string name="lang_hinglish">Hinglish</string>
+    <string name="lang_hindi">हिंदी (Hindi)</string>
+    <string name="lang_english">English</string>
+    <string name="onboarding_next">Continue</string>
+    <string name="onboarding_card1_title">Clear sales accounting</string>
+    <string name="onboarding_card1_body">Single or multiple crops, Variety and Chhat — all in one bilti. Crates, weight, rate, and balance calculate automatically.</string>
+    <string name="onboarding_card2_title">Your data stays with you</string>
+    <string name="onboarding_card2_body">No server, no tracking. All records live safely inside your own Google Drive Sheet.</string>
+    <string name="onboarding_card3_title">Offline-ready and simple</string>
+    <string name="onboarding_card3_body">Add entries even without internet. Syncs when online. Explore Demo mode first.</string>
+    <string name="onboarding_try_demo">Try Demo</string>
+    <string name="onboarding_start_google">Start with Google</string>
+    <string name="onboarding_google_phase3_title">Google Sign-In &amp; Drive Setup</string>
+    <string name="onboarding_google_phase3_body">After signing in, your accounting stays safely inside your own Google Drive Sheet.</string>
+    <string name="action_ok">OK</string>
+
+    <!-- Phase 3: Google Login, Drive permission & Sheet setup -->
+    <string name="auth_client_id_missing">Google Cloud Client ID is not configured yet. Complete Cloud setup first, or explore Demo mode.</string>
+    <string name="auth_drive_permission_title">Google Drive permission</string>
+    <string name="auth_allow_drive">Grant permission</string>
+    <string name="auth_retry_drive">Try permission again</string>
+    <string name="auth_drive_denied_title">Drive permission was denied</string>
+    <string name="auth_drive_denied_body">FarmerBook cannot open or create your Google Sheet without Drive access. The app can only access files it creates.</string>
+    <string name="auth_login_failed">Google Sign-In did not complete. Please try again.</string>
+    <string name="auth_signing_in">Connecting to Google…</string>
+    <string name="auth_token_expired">Session expired. Please sign in or re-authorize.</string>
+    <string name="auth_err_code_label">Error code: %1$s</string>
+    <string name="auth_err_dev_error">Google Cloud config mismatch: verify package name (in.farmerbook.app), SHA-1, and Web Client ID.</string>
+    <string name="auth_err_no_credential">No matching Google account found on this phone, or your email is not added as a test user.</string>
+    <string name="auth_err_network">Could not reach Google servers. Check your internet connection and retry.</string>
+    <string name="auth_err_unsupported">Google Play Services is outdated or Credential Manager is unsupported on this device.</string>
+    <string name="auth_err_consent_cancelled">You closed or cancelled the Drive permission dialog.</string>
+    <string name="auth_err_token_empty">Google returned an empty token. Check the drive.file scope in Data Access and test users.</string>
+    <string name="auth_err_detail_line">Reason: %1$s</string>
+    <string name="sheet_searching">Searching your Drive for an existing Sheet…</string>
+    <string name="sheet_setup_title">Create new Hisaab Sheet</string>
+    <string name="sheet_setup_subtitle">No existing FarmerBook Sheet was found for this account. Enter your business name to create one:</string>
+    <string name="sheet_business_name_label">Business name</string>
+    <string name="sheet_create_btn">Create new Sheet</string>
+    <string name="sheet_creating">Creating Sheet and Photo folders in Drive…</string>
+    <string name="sheet_picker_title">Multiple Sheets found</string>
+    <string name="sheet_picker_body">Choose the Sheet you want to connect:</string>
+    <string name="sheet_trashed_title">Existing Sheet is in Trash</string>
+    <string name="sheet_trashed_body">Found "%1$s" in your Google Drive Trash. Open Google Drive, restore it from Trash, then tap "Search again".</string>
+    <string name="sheet_missing_or_revoked_title">Sheet missing or access revoked</string>
+    <string name="sheet_missing_or_revoked_body">The linked Sheet was deleted or Drive permission was revoked.</string>
+    <string name="sheet_retry_search">Search again</string>
+    <string name="sheet_reading">Reading data from Sheet…</string>
+    <string name="sheet_connected_badge">SHEET</string>
+    <string name="sheet_connected_info">Connected Google Sheet: %1$s</string>
+    <string name="sheet_readonly_phase3_title">Save/Edit arrives in Phase 4</string>
+    <string name="sheet_readonly_phase3_body">Phase 3 supports creating and READING your real Google Sheet. Saving, editing, and offline queue arrive in Phase 4.</string>
+    <string name="sheet_refresh_done">Sheet refreshed</string>
+    <string name="sheet_error_network">No internet or Google did not respond. Please try again.</string>
+    <string name="sheet_error_duplicate_guard">Sheet creation is already in progress, please wait…</string>
+    <string name="sheet_raw_errors_note">%1$d invalid numeric cells found in Sheet (saved for audit).</string>
+    <string name="settings_account_title">Google Account</string>
+    <string name="settings_sheet_label">Sheet: %1$s</string>
+    <string name="settings_refresh_sheet">Refresh Sheet</string>
+    <string name="settings_logout">Log out</string>
+    <string name="settings_switch_to_demo">Switch to Demo mode</string>
+    <string name="action_refresh">Refresh</string>
+
+    <!-- Phase 4: Real Sheet Save, Offline Queue, Conflict & Photo -->
+    <string name="form_saved_queued">Saved on phone — queued to sync to Sheet</string>
+    <string name="detail_trashed_queued">Moved to Trash — row will never be deleted from Sheet</string>
+    <string name="sync_banner_pending">%1$d entries pending sync</string>
+    <string name="sync_banner_offline_pending">Offline - %1$d entries pending sync</string>
+    <string name="sync_banner_photos_pending">%1$d photos pending upload</string>
+    <string name="sync_banner_failed">Sync failed — Retry (%1$d)</string>
+    <string name="sync_banner_conflict">%1$d conflict detected (edited elsewhere)</string>
+    <string name="sync_banner_syncing">Syncing to Sheet…</string>
+    <string name="sync_action_sync_now">Sync now</string>
+    <string name="sync_action_review_conflict">Review</string>
+    <string name="sync_status_synced">Saved in Sheet</string>
+    <string name="sync_status_pending">Pending sync</string>
+    <string name="sync_status_failed">Failed — Retry</string>
+    <string name="sync_status_conflict">Conflict (Rev mismatch)</string>
+    <string name="conflict_dialog_title">This entry was edited elsewhere in the Sheet</string>
+    <string name="conflict_local_label">Your edit (Rev %1$d)</string>
+    <string name="conflict_remote_label">In Sheet (Rev %1$d)</string>
+    <string name="conflict_keep_mine">Keep mine</string>
+    <string name="conflict_keep_sheet">Keep Sheet value</string>
+    <string name="conflict_resolved_local">Your change is queued for sync</string>
+    <string name="conflict_resolved_remote">Kept the version from Sheet</string>
+    <string name="photo_section_title">Bilti Photo (optional)</string>
+    <string name="photo_pick_gallery">Pick from gallery</string>
+    <string name="photo_take_camera">Take photo</string>
+    <string name="photo_remove">Remove photo</string>
+    <string name="photo_status_pending">Photo pending upload</string>
+    <string name="photo_status_uploaded">Photo saved in Drive</string>
+    <string name="photo_status_failed">Photo failed — Retry</string>
+    <string name="photo_compress_failed">Could not prepare photo; Bilti will save without photo</string>
+    <string name="photo_preview_cd">Bilti photo</string>
+    <string name="photo_open_drive">Open photo in Drive</string>
+    <string name="logout_pending_title">%1$d entries/photos pending sync</string>
+    <string name="logout_pending_body">Logging out now will discard %1$d unsynced local entries/photos before they reach your Google Sheet. Please connect and let them sync first.</string>
+    <string name="logout_anyway">Log out anyway</string>
+    <string name="logout_stay">Stay</string>
+    <string name="sync_done_all">All entries synced to Sheet</string>
+    <string name="sync_need_auth">Please sign in or re-authorize to sync</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_bikri">Sales</string>
+    <string name="nav_hisab">Reports</string>
+    <string name="nav_kharcha">Expenses</string>
+    <string name="nav_stock">Stock</string>
+    <string name="nav_settings">Settings</string>
+    <string name="action_add_bilti">New Bilti</string>
+
+    <!-- Common status & actions -->
+    <string name="status_paid">Paid</string>
+    <string name="status_due">Due</string>
+    <string name="status_advance">Advance</string>
+    <string name="status_amount_pending">Amount pending</string>
+    <string name="status_no_photo">No photo</string>
+    <string name="status_sync_pending">Sending</string>
+    <string name="status_sync_failed">Failed — Retry</string>
+    <string name="status_stock_empty">OUT</string>
+    <string name="status_stock_low">LOW</string>
+    <string name="status_stock_ok">OK</string>
+    <string name="status_rate_unknown">unknown</string>
+    <string name="status_from_stock">[from stock]</string>
+    <string name="demo_badge">DEMO</string>
+    <string name="demo_banner_info">DEMO MODE — All names and data are sample data. Nothing goes to Google Sheet.</string>
+
+    <string name="action_save">Save</string>
+    <string name="action_save_anyway">Add anyway</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Move to Trash</string>
+    <string name="action_restore">Restore</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_share">Share</string>
+    <string name="action_fix">Fix</string>
+    <string name="action_open_old">Open existing</string>
+    <string name="action_fill_amount">Enter amount</string>
+    <string name="action_see_entries">View entries</string>
+    <string name="action_reset_filters">Clear filters</string>
+
+    <!-- Date filters -->
+    <string name="filter_today">Today</string>
+    <string name="filter_this_month">This month</string>
+    <string name="filter_this_fy">This year</string>
+    <string name="filter_all_time">All</string>
+    <string name="filter_custom_date">Custom dates</string>
+    <string name="filter_from_date">From</string>
+    <string name="filter_to_date">To</string>
+
+    <!-- Ghar (Home) -->
+    <string name="home_total_bikri">Total Sales</string>
+    <string name="home_received">Received</string>
+    <string name="home_due">Due</string>
+    <string name="home_total_weight">Total Weight</string>
+    <string name="home_today_card_title">Today\'s Sales</string>
+    <string name="home_today_entries">%1$d biltis</string>
+    <string name="home_pending_alert_title">%1$d biltis pending amount</string>
+    <string name="home_pending_alert_action">View &amp; enter</string>
+    <string name="home_recent_title">Last 5 Biltis</string>
+    <string name="home_empty_title">No biltis yet</string>
+    <string name="home_empty_body">Add your first sales bilti to get started.</string>
+    <string name="empty_bikri_cta">Add your first bilti</string>
+
+    <!-- Bikri list & filters -->
+    <string name="bikri_search_hint">Search party, farm, crop, or bilti no</string>
+    <string name="bikri_filter_pending_amount">Amount blank</string>
+    <string name="bikri_filter_has_due">Has due</string>
+    <string name="bikri_filter_party">Party</string>
+    <string name="bikri_filter_farm">Farm</string>
+    <string name="bikri_filter_maal">Crop</string>
+    <string name="bikri_filter_all">All</string>
+    <string name="bikri_summary_bar">%1$d biltis · %2$s kg · %3$s</string>
+    <string name="bikri_summary_due">Due: %1$s</string>
+    <string name="bikri_bilti_no_label">Bilti #%1$s</string>
+    <string name="bikri_no_bilti_no">No #</string>
+    <string name="bikri_empty_filtered">No biltis match these filters</string>
+    <string name="bikri_trash_chip">Trash (%1$d)</string>
+    <string name="bilti_meta_peti_kg">%1$s crates · %2$s kg</string>
+
+    <!-- Bilti Detail -->
+    <string name="detail_title">Bilti Details</string>
+    <string name="detail_party">Party</string>
+    <string name="detail_farm">Farm</string>
+    <string name="detail_grahak">Buyer</string>
+    <string name="detail_date">Date</string>
+    <string name="detail_bilti_no">Bilti No</string>
+    <string name="detail_note">Note</string>
+    <string name="detail_variety_tag">Variety</string>
+    <string name="detail_chhat_tag">Chhat</string>
+    <string name="detail_maal_rate">Crop Rate (excl. chhat): %1$s/kg</string>
+    <string name="detail_total_peti">Total Crates</string>
+    <string name="detail_total_weight">Total Weight</string>
+    <string name="detail_total_amount">Total Amount</string>
+    <string name="detail_received">Received</string>
+    <string name="detail_balance_due">Due</string>
+    <string name="detail_balance_advance">Advance</string>
+    <string name="detail_delete_title">Move to Trash?</string>
+    <string name="detail_delete_body">This bilti will be excluded from all totals. You can restore it in the app for 30 days. Rows are never auto-deleted from Google Sheet.</string>
+    <string name="detail_fill_amount_title">Enter amount</string>
+    <string name="detail_line_amount_pending">Amount blank</string>
+
+    <!-- Bilti Form (Simple First) -->
+    <string name="form_title_new">New Bilti</string>
+    <string name="form_title_edit">Edit Bilti</string>
+    <string name="form_date">Date</string>
+    <string name="form_party">Party</string>
+    <string name="form_farm">Farm</string>
+    <string name="form_grahak">Buyer (optional)</string>
+    <string name="form_bilti_no">Bilti No (optional)</string>
+    <string name="form_note">Note (optional)</string>
+    <string name="form_more_details">Buyer, Bilti No, Note</string>
+    <string name="form_hide_more_details">Hide extras</string>
+    <string name="form_maal">Crop</string>
+    <string name="form_variety">Variety (optional)</string>
+    <string name="form_peti">Crates (50+90 allowed)</string>
+    <string name="form_wajan">Weight kg (50+90 allowed)</string>
+    <string name="form_rate">Rate</string>
+    <string name="form_rakam">Amount (Rs)</string>
+    <string name="form_rate_per_kg">per kg</string>
+    <string name="form_rate_per_peti">per crate</string>
+    <string name="form_parsed_hint">= %1$s</string>
+    <string name="form_add_variety">+ Add variety</string>
+    <string name="form_chhat_switch">Has Chhat</string>
+    <string name="form_chhat_label">Chhat line</string>
+    <string name="form_add_other_maal">+ Add another crop</string>
+    <string name="form_maal_subtotal">%1$s total: %2$s crates · %3$s kg · %4$s</string>
+    <string name="form_parapat">Received (whole bilti)</string>
+    <string name="form_add_new_option">+ Add new: %1$s</string>
+    <string name="form_update_rakam_prompt">Update amount too? New: %1$s</string>
+    <string name="form_update_rakam_yes">Update</string>
+    <string name="form_update_rakam_no">Keep old</string>
+    <string name="form_chhat_off_title">Remove Chhat?</string>
+    <string name="form_chhat_off_body">Data entered in the Chhat line will be removed. Continue?</string>
+    <string name="form_edit_confirm_title">Review changes (Old → New)</string>
+    <string name="form_edit_confirm_save">Confirm save</string>
+    <string name="form_draft_restored">Previous unfinished draft restored</string>
+    <string name="form_draft_discard">Discard</string>
+    <string name="form_error_required">Party, Farm, and Crop are required</string>
+    <string name="form_error_invalid_number">Enter a valid number (e.g. 50 or 50+90)</string>
+    <string name="form_saved_demo">Saved in Demo mode</string>
+
+    <!-- Pre-save warnings -->
+    <string name="warning_dialog_title">Check before saving</string>
+    <string name="warning_duplicate_bilti">This Bilti No already exists in this Farm</string>
+    <string name="warning_rakam_eq_wajan">Amount equals Weight (both above 100)</string>
+    <string name="warning_parapat_gt_total">Received amount is greater than Total Amount</string>
+    <string name="warning_future_date">Selected date is in the future</string>
+    <string name="warning_old_date">Selected date is older than 1 year</string>
+    <string name="warning_unusual_weight">%1$s weight differs 3x from average</string>
+    <string name="warning_similar_name">Did you mean: %1$s?</string>
+    <string name="warning_use_existing">Use existing</string>
+    <string name="warning_keep_new">Add new</string>
+
+    <!-- Hisab (Reports) -->
+    <string name="hisab_tab_party">Party</string>
+    <string name="hisab_tab_farm">Farm</string>
+    <string name="hisab_tab_maal">Crop</string>
+    <string name="hisab_tab_day">Day</string>
+    <string name="hisab_tab_month">Month</string>
+    <string name="hisab_entries_count">%1$d biltis</string>
+    <string name="hisab_maal_note">Totals are strictly by main Crop. Variety and Chhat never get separate report rows.</string>
+    <string name="hisab_maal_rate_label">Rate (excl. chhat): %1$s/kg</string>
+    <string name="hisab_empty">No report data for selected dates</string>
+    <string name="hisab_detail_title">%1$s Summary</string>
+    <string name="hisab_grand_total">GRAND TOTAL</string>
+
+    <!-- Kachra (Trash) -->
+    <string name="trash_title">Trash (Restore for 30 days)</string>
+    <string name="trash_note">The 30-day window is display-only in the app. Trash rows are never auto-deleted from Google Sheet.</string>
+    <string name="trash_empty">Trash is empty</string>
+    <string name="trash_restored">Bilti restored</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_theme">Appearance (Theme)</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="setting_wifi_only_photo">Upload photos on Wi-Fi only</string>
+    <string name="setting_wifi_only_photo_desc">When off, photos upload on both Wi-Fi and mobile data</string>
+    <string name="settings_trash">Trash (Restore)</string>
+    <string name="settings_reset_demo">Reset demo data</string>
+    <string name="settings_reset_demo_done">Demo data reset</string>
+    <string name="settings_about">About app</string>
+    <string name="settings_about_body">Version: %1$s\nPackage: %2$s\nSupport: %3$s</string>
+
+    <!-- Phase 5 module notices -->
+    <string name="phase5_kharcha_title">Expenses (Phase 5)</string>
+    <string name="phase5_kharcha_body">This phase delivers Home, Sales, Bilti Form, and Reports with Demo data. Expenses, receipts, and automatic [from stock] rows arrive in Phase 5.</string>
+    <string name="phase5_stock_title">Stock — Medicine &amp; Fertilizer (Phase 5)</string>
+    <string name="phase5_stock_body">FIFO stock engine, unit conversions (kg/g, ltr/ml), and low-stock alerts are built in Phase 1. This screen connects in Phase 5.</string>
+
+    <!-- Sync / domain messages -->
+    <string name="warning_dawa_stock_auto">Used stock medicine is added automatically; do not enter it twice.</string>
+    <string name="warning_conflict_edited">This entry was updated elsewhere</string>
+    <string name="warning_stock_insufficient">Only %1$s remaining</string>
+    <string name="warning_offline_queue">Offline - %1$d entries pending upload</string>
+    <string name="trash_restore_window">Restore available for 30 days</string>
+
+    <!-- Units -->
+    <string name="unit_kg">kg</string>
+    <string name="unit_gram">gram</string>
+    <string name="unit_ltr">ltr</string>
+    <string name="unit_ml">ml</string>
+    <string name="unit_packet">packet</string>
+    <string name="unit_bori">bag</string>
+    <string name="unit_piece">piece</string>
+    <string name="unit_dabba">box</string>
+
+    <!-- Default master lists -->
+    <string name="default_maal_baigan">Brinjal</string>
+    <string name="default_maal_amrud">Guava</string>
+    <string name="default_maal_tamatar">Tomato</string>
+    <string name="default_maal_mausami">Sweet Lime</string>
+    <string name="default_maal_kohda">Pumpkin</string>
+    <string name="default_maal_mircha">Chilli</string>
+    <string name="default_maal_khira">Cucumber</string>
+    <string name="default_maal_kathal">Jackfruit</string>
+    <string name="default_maal_lauki">Bottle Gourd</string>
+    <string name="default_maal_gobhi">Cauliflower</string>
+    <string name="default_maal_aloo">Potato</string>
+    <string name="default_maal_pyaz">Onion</string>
+    <string name="default_maal_aam">Mango</string>
+    <string name="default_maal_kela">Banana</string>
+    <string name="default_maal_papita">Papaya</string>
+    <string name="default_maal_nimbu">Lemon</string>
+
+    <string name="default_bhag_mazdoori">Labour</string>
+    <string name="default_bhag_dawa_khad">Medicine &amp; Fertilizer</string>
+    <string name="default_bhag_beej">Seeds</string>
+    <string name="default_bhag_gaadi_bhada">Transport</string>
+    <string name="default_bhag_khana">Food</string>
+    <string name="default_bhag_anya">Other</string>
+
+    <!-- Phase 5: Kharcha & Parapti -->
+    <string name="kharcha_total_kharcha">Total Expense</string>
+    <string name="kharcha_total_parapti">Total Receipt</string>
+    <string name="kharcha_shesh">Balance (Receipt - Expense)</string>
+    <string name="kharcha_bikri_separate_note">Sales are not included here — Sales are shown in a separate tab.</string>
+    <string name="kharcha_unknown_stock_note">Some medicine purchase rates are blank, so their cost is "unknown".</string>
+    <string name="kharcha_type_kharcha">Expense</string>
+    <string name="kharcha_type_parapti">Receipt</string>
+    <string name="kharcha_form_new">New Expense / Receipt</string>
+    <string name="kharcha_form_edit">Edit Expense</string>
+    <string name="kharcha_field_bhag">Category</string>
+    <string name="kharcha_field_vivaran">Description (optional)</string>
+    <string name="kharcha_field_rakam">Amount (Rs)</string>
+    <string name="kharcha_bill_photo">Bill Photo (optional)</string>
+    <string name="kharcha_open_drive_bill">Open bill in Drive</string>
+    <string name="kharcha_stock_se_tag">[from stock]</string>
+    <string name="kharcha_stock_auto_note">Auto-added from stock (not written to Kharcha tab)</string>
+    <string name="kharcha_empty">No expenses or receipts in this period</string>
+    <string name="kharcha_filter_all">All Farms</string>
+    <string name="kharcha_error_required">Farm, Category, and valid Amount are required</string>
+    <string name="kharcha_saved_demo">Saved in demo</string>
+    <string name="kharcha_saved_queued">Saved on phone — queued for Sheet sync</string>
+    <string name="kharcha_trashed_queued">Moved to Trash — Sheet row stays intact</string>
+    <string name="kharcha_restored">Expense restored</string>
+    <string name="kharcha_delete_title">Move expense to Trash?</string>
+    <string name="kharcha_delete_body">It will not count in Balance. Sheet row is never deleted.</string>
+    <string name="kharcha_tab_entries">Expense &amp; Receipt</string>
+    <string name="kharcha_tab_trash">Trash (%1$d)</string>
+
+    <!-- Phase 5: Stock (Dawa aur Khad) -->
+    <string name="stock_type_aaya">IN (Purchased)</string>
+    <string name="stock_type_laga">USED (Applied)</string>
+    <string name="stock_form_new">New Stock Entry</string>
+    <string name="stock_form_edit">Edit Stock</string>
+    <string name="stock_field_naam">Medicine / Fertilizer name</string>
+    <string name="stock_field_matra">Quantity</string>
+    <string name="stock_field_unit">Unit</string>
+    <string name="stock_field_rate">Rate (per unit, blank = unknown)</string>
+    <string name="stock_rate_unknown">unknown</string>
+    <string name="stock_health_khatam">OUT</string>
+    <string name="stock_health_kam">LOW</string>
+    <string name="stock_health_theek">OK</string>
+    <string name="stock_negative_warning">Stock is negative — check older IN/USED entries</string>
+    <string name="stock_label_aaya">In</string>
+    <string name="stock_label_laga">Used</string>
+    <string name="stock_label_bacha">Remaining</string>
+    <string name="stock_label_laga_cost">Used Cost</string>
+    <string name="stock_label_bacha_value">Stock Value</string>
+    <string name="stock_section_balance">Remaining Stock (FIFO)</string>
+    <string name="stock_section_history">In / Used History</string>
+    <string name="stock_empty">No stock entries yet</string>
+    <string name="stock_error_required">Farm, Name, and valid Quantity are required</string>
+    <string name="stock_error_insufficient">Only %1$s remaining — cannot save higher usage</string>
+    <string name="stock_error_unit_mismatch">Incompatible unit — only convert kg/gram or ltr/ml</string>
+    <string name="stock_saved_demo">Stock saved in demo</string>
+    <string name="stock_saved_queued">Stock saved on phone — queued for Sheet sync</string>
+    <string name="stock_trashed_queued">Stock moved to Trash — Sheet row stays intact</string>
+    <string name="stock_restored">Stock entry restored</string>
+    <string name="stock_delete_title">Move stock entry to Trash?</string>
+    <string name="stock_delete_body">FIFO will recalculate. Sheet row is never deleted.</string>
+    <string name="stock_set_limit">Set limit</string>
+    <string name="stock_limit_dialog_title">Low-stock limit for %1$s</string>
+    <string name="stock_limit_hint">Shows LOW when remaining is at or below (%1$s)</string>
+    <string name="stock_limit_saved">Limit saved</string>
+    <string name="stock_limit_current">Limit: %1$s %2$s</string>
+    <string name="stock_unit_note">kg/gram and ltr/ml convert together. Packet, bori, piece, and box never mix.</string>
+    <string name="stock_tab_all">All</string>
+
+    <!-- Phase 5: Low stock notification setting (default OFF) -->
+    <string name="setting_low_stock_notif">Low stock alert (Notification)</string>
+    <string name="setting_low_stock_notif_desc">Off by default. When on, alerts for OUT/LOW items.</string>
+    <string name="notif_channel_stock">Low Stock Alerts</string>
+    <string name="notif_low_stock_title">Stock low / out</string>
+    <string name="notif_low_stock_body">%1$d items are low or out: %2$s</string>
+    <string name="notif_permission_denied">Notification permission denied — toggle stays off</string>
+    <string name="cd_add_kharcha">Add Expense or Receipt</string>
+    <string name="cd_add_stock">Add Stock entry</string>
+
+    <!-- Phase 6: Jaanch screen -->
+    <string name="jaanch_title">Audit Check</string>
+    <string name="jaanch_settings_desc">Blank amounts, duplicate bill no, mismatched totals, unusual dates, invalid numbers, negative stock</string>
+    <string name="jaanch_summary_issues">%1$d issues found</string>
+    <string name="jaanch_all_clean_title">All clear!</string>
+    <string name="jaanch_all_clean_body">No errors or incomplete entries found right now.</string>
+    <string name="jaanch_fix_action">Fix it</string>
+    <string name="jaanch_read_only_note">The app never changes data automatically. Tap "Fix it" on any issue to review and edit it yourself.</string>
+    <string name="jaanch_issue_paisa_khaali">Amount missing</string>
+    <string name="jaanch_issue_bilti_no_dohra">Duplicate bill number</string>
+    <string name="jaanch_issue_kul_alag">Total mismatch</string>
+    <string name="jaanch_issue_ajeeb_tarikh">Unusual date</string>
+    <string name="jaanch_issue_galat_ank">Invalid number in Sheet</string>
+    <string name="jaanch_issue_stock_minus">Negative stock balance</string>
+    <string name="jaanch_issue_paisa_khaali_desc">One or more lines in this bill have a blank rate or amount.</string>
+    <string name="jaanch_issue_bilti_no_dohra_desc">This bill number appears more than once in the same farm.</string>
+    <string name="jaanch_issue_kul_alag_desc">The Sheet total differs from the sum of its line amounts.</string>
+    <string name="jaanch_issue_ajeeb_tarikh_desc">The date is in the future or more than 1 year old.</string>
+    <string name="jaanch_issue_galat_ank_desc">A numeric Sheet cell contains text or an invalid number.</string>
+    <string name="jaanch_issue_stock_minus_desc">Stock fell below zero after editing an older entry.</string>
+
+    <!-- Phase 6: PDF & Share -->
+    <string name="action_pdf_share">Share PDF</string>
+    <string name="action_pdf_print">Print</string>
+    <string name="pdf_generating">Creating PDF...</string>
+    <string name="pdf_error">Could not create PDF. Please try again.</string>
+    <string name="pdf_demo_watermark">DEMO</string>
+    <string name="pdf_chooser_title">Share PDF (WhatsApp / Gmail / Print)</string>
+    <string name="pdf_print_job_name">FarmerBook PDF</string>
+    <string name="pdf_parchi_title">Bill Receipt</string>
+    <string name="pdf_report_party_title">Party Statement</string>
+    <string name="pdf_report_farm_title">Farm Statement</string>
+    <string name="pdf_report_maal_title">Crop Report</string>
+    <string name="pdf_report_day_title">Daily Statement</string>
+    <string name="pdf_report_month_title">Monthly Statement</string>
+    <string name="pdf_report_kharcha_title">Expense &amp; Receipt Report</string>
+    <string name="pdf_report_stock_title">Stock Report (FIFO)</string>
+    <string name="pdf_filter_label">Filter: %1$s</string>
+    <string name="pdf_date_label">Date: %1$s</string>
+    <string name="pdf_generated_on">Created: %1$s</string>
+    <string name="pdf_page_label">Page %1$d / %2$d</string>
+    <string name="pdf_page_subtotal">Page subtotal</string>
+    <string name="pdf_grand_total">GRAND TOTAL</string>
+    <string name="pdf_col_maal">Crop</string>
+    <string name="pdf_col_peti">Crates</string>
+    <string name="pdf_col_wajan">Weight (kg)</string>
+    <string name="pdf_col_rate">Rate</string>
+    <string name="pdf_col_rakam">Amount</string>
+    <string name="pdf_col_name">Name</string>
+    <string name="pdf_col_entries">Bills</string>
+    <string name="pdf_col_mila">Received</string>
+    <string name="pdf_col_baaki">Balance</string>
+    <string name="pdf_col_date">Date</string>
+    <string name="pdf_col_farm">Farm</string>
+    <string name="pdf_col_type">Type</string>
+    <string name="pdf_col_bhag">Category</string>
+    <string name="pdf_col_detail">Notes</string>
+    <string name="pdf_col_item">Item</string>
+    <string name="pdf_col_aaya">In</string>
+    <string name="pdf_col_laga">Used</string>
+    <string name="pdf_col_bacha">Left</string>
+    <string name="pdf_col_value">Value</string>
+    <string name="pdf_col_status">Status</string>
+    <string name="pdf_empty_rows">No entries for this filter.</string>
+    <string name="pdf_maal_no_variety_note">Crop report excludes separate variety and grade names.</string>
+    <string name="pdf_parchi_rate_line">Rate: %1$s</string>
+    <string name="pdf_parchi_chhat_tag">Grade/C</string>
+    <string name="pdf_parchi_advance">Advance</string>
+    <string name="pdf_parchi_due">Due</string>
+    <string name="pdf_kharcha_shesh">Balance (Receipts - Expenses)</string>
+    <string name="pdf_kharcha_bikri_note">Sales are not included here.</string>
+    <string name="pdf_stock_unknown_rate">unknown</string>
+
+    <!-- Phase 6: Settings Business Branding, Open Sheet, Sync, Backup -->
+    <string name="settings_business_title">Business Name &amp; Logo</string>
+    <string name="settings_business_name_label">Business / Shop name</string>
+    <string name="settings_business_name_hint">Shown at the top of PDF receipts and reports</string>
+    <string name="settings_business_save">Save name</string>
+    <string name="settings_business_saved">Business name saved</string>
+    <string name="settings_business_logo">Logo (optional)</string>
+    <string name="settings_logo_pick">Choose logo</string>
+    <string name="settings_logo_remove">Remove logo</string>
+    <string name="settings_logo_updated">Logo updated</string>
+    <string name="settings_open_sheet">Open my Sheet</string>
+    <string name="settings_open_sheet_error">Could not open Sheet link</string>
+    <string name="settings_sync_status_title">Sync status</string>
+    <string name="settings_sync_status_all_ok">All data is safe in Google Sheet</string>
+    <string name="settings_sync_status_pending">%1$d entries, %2$d photos, %3$d conflicts pending</string>
+    <string name="settings_sync_status_offline">Offline — will sync automatically when online</string>
+    <string name="settings_backup_title">Backup Copy</string>
+    <string name="settings_backup_desc">Create a safe copy of this Sheet in your Google Drive</string>
+    <string name="settings_backup_btn">Create backup copy</string>
+    <string name="settings_backup_success">Backup copy created in Drive</string>
+    <string name="settings_backup_failed">Could not create backup copy. Check internet and permission.</string>
+    <string name="settings_backup_demo_note">Backup works only in live Google Sheet mode.</string>
+
+    <!-- Phase 7: Backup isolation, Privacy links & Account Delete -->
+    <string name="sheet_backup_not_allowed">This is a backup copy. The app never writes to backup copies — please select your main Sheet.</string>
+    <string name="settings_privacy_policy">Privacy Policy</string>
+    <string name="settings_account_delete_page">Account Deletion info (web)</string>
+    <string name="settings_link_open_error">Could not open link</string>
+    <string name="settings_revoke_google_hint">To revoke Google access anytime, open myaccount.google.com/permissions.</string>
+    <string name="settings_open_google_permissions">Open Google permissions</string>
+    <string name="account_delete_card_title">Delete account &amp; data</string>
+    <string name="account_delete_card_desc">Removes all local data and session from this phone. You will be asked separately before moving any Drive Sheet or photos to Trash.</string>
+    <string name="account_delete_btn">Delete account</string>
+    <string name="account_delete_confirm_title">Erase phone data?</string>
+    <string name="account_delete_confirm_body">This removes the local FarmerBook cache, pending photos, business logo, and Google sign-in from this phone. Next, we will ask separately whether to keep or trash your Drive Sheet and photos.</string>
+    <string name="account_delete_pending_warning">Warning: %1$d unsent entries or photos have not reached your Sheet yet! Deleting now may lose them permanently.</string>
+    <string name="account_delete_confirm_btn">Continue (Clear phone)</string>
+    <string name="account_delete_cancel_btn">Cancel</string>
+    <string name="account_delete_drive_title">What about your Google Drive Sheet &amp; photos?</string>
+    <string name="account_delete_drive_body">Default: keep everything safely in your Drive. Only choose Trash below if you want them moved to Google Drive Trash (recoverable for 30 days).</string>
+    <string name="account_delete_drive_keep_default">Keep in Drive (Recommended)</string>
+    <string name="account_delete_drive_trash">Move Sheet &amp; photos to Trash</string>
+    <string name="account_delete_in_progress">Clearing account data…</string>
+    <string name="account_delete_done_kept">Phone data and sign-in cleared. Your Drive Sheet and photos remain safe.</string>
+    <string name="account_delete_done_trashed">Phone data cleared and Drive Sheet/photos moved to Trash.</string>
+    <string name="account_delete_done_trash_partial">Phone data cleared, but some Drive files could not be trashed. Please check Google Drive.</string>
+</resources>

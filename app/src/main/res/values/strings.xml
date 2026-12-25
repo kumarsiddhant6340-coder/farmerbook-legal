@@ -1,0 +1,562 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App identity -->
+    <string name="app_name">FarmerBook</string>
+    <string name="play_store_title">FarmerBook: Bikri Hisab</string>
+    <string name="app_tagline">Bikri, Kharcha aur Stock — Aapke Google Drive me</string>
+
+    <!-- SINGLE SOURCE OF TRUTH: Release se pehle support email aur GitHub Pages links sirf yahin badlein -->
+    <string name="support_email" translatable="false">kumarsiddhant6340@gmail.com</string>
+    <string name="privacy_policy_url" translatable="false">https://farmerbook.github.io/farmerbook/privacy-policy.html</string>
+    <string name="account_delete_url" translatable="false">https://farmerbook.github.io/farmerbook/account-deletion.html</string>
+    <string name="drive_permission_explainer" translatable="false">Aapka hisaab aapke apne Google Drive me rahega. App sirf apni banayi file dekh sakti hai.</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_app_logo">FarmerBook bahi-khata aur patti logo</string>
+    <string name="cd_back">Peeche jao</string>
+    <string name="cd_close">Band karo</string>
+    <string name="cd_settings">Settings kholo</string>
+    <string name="cd_search">Khojo</string>
+    <string name="cd_clear_search">Search saaf karo</string>
+    <string name="cd_add_bilti">Nayi bilti jodo</string>
+    <string name="cd_pick_date">Tarikh chuno</string>
+    <string name="cd_remove_line">Line hatao</string>
+    <string name="cd_remove_maal">Maal card hatao</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_lang_title">Apni bhasha chuno</string>
+    <string name="onboarding_lang_subtitle">Baad me Settings se kabhi bhi badal sakte hain. Default Hinglish hai.</string>
+    <string name="lang_hinglish">Hinglish</string>
+    <string name="lang_hindi">हिंदी (Hindi)</string>
+    <string name="lang_english">English</string>
+    <string name="onboarding_next">Aage badho</string>
+    <string name="onboarding_card1_title">Bikri ka pakka hisaab</string>
+    <string name="onboarding_card1_body">Ek maal ya kai maal, Variety aur Chhat — sab ek hi bilti me. Peti, Wajan, Rate aur Baaki apne aap ginega.</string>
+    <string name="onboarding_card2_title">Data sirf aapke paas</string>
+    <string name="onboarding_card2_body">Koi server nahi, koi tracking nahi. Aapka saara hisaab aapke apne Google Drive ki Sheet me surakshit rahega.</string>
+    <string name="onboarding_card3_title">Offline aur bina tension</string>
+    <string name="onboarding_card3_body">Net na ho tab bhi entry save hogi. Net aate hi bhej dega. Pehle Demo chala kar dekhein.</string>
+    <string name="onboarding_try_demo">Demo dekho</string>
+    <string name="onboarding_start_google">Google se shuru karo</string>
+    <string name="onboarding_google_phase3_title">Google se login aur Drive Setup</string>
+    <string name="onboarding_google_phase3_body">Google login ke baad aapka hisaab aapke apne Drive ki Sheet me rahega.</string>
+    <string name="action_ok">Theek hai</string>
+
+    <!-- Phase 3: Google Login, Drive permission & Sheet setup -->
+    <string name="auth_client_id_missing">Google Cloud Client ID abhi joda nahi gaya hai. Pehle Cloud setup poora karein, tab tak Demo dekhein.</string>
+    <string name="auth_drive_permission_title">Google Drive ki ijazat</string>
+    <string name="auth_allow_drive">Ijazat do</string>
+    <string name="auth_retry_drive">Dobara ijazat do</string>
+    <string name="auth_drive_denied_title">Drive ki ijazat nahi mili</string>
+    <string name="auth_drive_denied_body">Bina Drive ijazat ke aapki Google Sheet khul ya ban nahi sakti. App sirf apni banayi file dekh sakti hai.</string>
+    <string name="auth_login_failed">Google login poora nahi ho saka. Dobara koshish karein.</string>
+    <string name="auth_signing_in">Google se jod rahe hain…</string>
+    <string name="auth_token_expired">Login ki muddat khatam ho gayi. Dobara login/ijazat dein.</string>
+    <string name="auth_err_code_label">Error code: %1$s</string>
+    <string name="auth_err_dev_error">Google Cloud setup match nahi hua: Package name (in.farmerbook.app), SHA-1 ya Web Client ID jaanchein.</string>
+    <string name="auth_err_no_credential">Is phone me login ke liye sahi Google account nahi mila ya test user joda nahi gaya hai.</string>
+    <string name="auth_err_network">Internet ya Google server se sampark nahi ho paya. Net jaanchkar dobara koshish karein.</string>
+    <string name="auth_err_unsupported">Is phone par Google Play Services purana hai ya Credential Manager support nahi karta.</string>
+    <string name="auth_err_consent_cancelled">Aapne Drive ki ijazat wala box band/cancel kar diya.</string>
+    <string name="auth_err_token_empty">Google ne login token khaali bheja. Data Access me drive.file scope aur test user jaanchein.</string>
+    <string name="auth_err_detail_line">Wajah: %1$s</string>
+    <string name="sheet_searching">Aapke Drive me purani Sheet dhundh rahe hain…</string>
+    <string name="sheet_setup_title">Nayi Hisaab Sheet banao</string>
+    <string name="sheet_setup_subtitle">Is Gmail par purani FarmerBook Sheet nahi mili. Vyapar ka naam likhkar nayi Sheet banayein:</string>
+    <string name="sheet_business_name_label">Vyapar ka naam</string>
+    <string name="sheet_create_btn">Nayi Sheet banao</string>
+    <string name="sheet_creating">Drive me Sheet aur Photo folder ban raha hai…</string>
+    <string name="sheet_picker_title">Ek se zyada Sheet mili</string>
+    <string name="sheet_picker_body">Jis Sheet se jodna hai use chunein:</string>
+    <string name="sheet_trashed_title">Purani Sheet Trash me hai</string>
+    <string name="sheet_trashed_body">Aapke Google Drive Trash me "%1$s" mili. Google Drive app kholkar Trash se "Restore" karein, phir "Dobara dhundho" dabayein.</string>
+    <string name="sheet_missing_or_revoked_title">Sheet nahi mili ya ijazat hat gayi</string>
+    <string name="sheet_missing_or_revoked_body">Purani Sheet delete ho chuki hai ya Drive ki ijazat hata di gayi hai.</string>
+    <string name="sheet_retry_search">Dobara dhundho</string>
+    <string name="sheet_reading">Sheet se data padh rahe hain…</string>
+    <string name="sheet_connected_badge">SHEET</string>
+    <string name="sheet_connected_info">Google Sheet jodi hui hai: %1$s</string>
+    <string name="sheet_readonly_phase3_title">Save/Edit Phase 4 me</string>
+    <string name="sheet_readonly_phase3_body">Phase 3 me asli Google Sheet banana aur PADHNA chalu hai. Asli Sheet me save, edit aur offline queue Phase 4 me chalu hoga.</string>
+    <string name="sheet_refresh_done">Sheet se naya data padh liya</string>
+    <string name="sheet_error_network">Net nahi mil raha ya Google jawab nahi de raha. Dobara koshish karein.</string>
+    <string name="sheet_error_duplicate_guard">Sheet pehle se ban rahi hai, kripya ruken…</string>
+    <string name="sheet_raw_errors_note">Sheet me %1$d galat ank mile (Jaanch ke liye alag rakhe hain).</string>
+    <string name="settings_account_title">Google Account</string>
+    <string name="settings_sheet_label">Sheet: %1$s</string>
+    <string name="settings_refresh_sheet">Sheet refresh karo</string>
+    <string name="settings_logout">Logout</string>
+    <string name="settings_switch_to_demo">Demo mode me jao</string>
+    <string name="action_refresh">Refresh</string>
+
+    <!-- Phase 4: Real Sheet Save, Offline Queue, Conflict & Photo -->
+    <string name="form_saved_queued">Phone par save ho gaya — Sheet me bhejne ke liye queue me joda gaya</string>
+    <string name="detail_trashed_queued">Kachra me daal diya — Sheet se row nahi hategi</string>
+    <string name="sync_banner_pending">%1$d entry bhejni baaki</string>
+    <string name="sync_banner_offline_pending">Offline - %1$d entry bhejni baaki</string>
+    <string name="sync_banner_photos_pending">%1$d photo bhejni baaki</string>
+    <string name="sync_banner_failed">Sync fail — Dobara bhejo (%1$d)</string>
+    <string name="sync_banner_conflict">%1$d entry me takrav (Sheet me bhi badla gaya)</string>
+    <string name="sync_banner_syncing">Sheet me bhej rahe hain…</string>
+    <string name="sync_action_sync_now">Abhi bhejo</string>
+    <string name="sync_action_review_conflict">Dekho</string>
+    <string name="sync_status_synced">Sheet me pakka save</string>
+    <string name="sync_status_pending">Bhejna baaki</string>
+    <string name="sync_status_failed">Fail — Dobara bhejo</string>
+    <string name="sync_status_conflict">Takrav (Rev alag)</string>
+    <string name="conflict_dialog_title">Ye entry Sheet me kahin aur se badli hai</string>
+    <string name="conflict_local_label">Aapka naya (Rev %1$d)</string>
+    <string name="conflict_remote_label">Sheet wala (Rev %1$d)</string>
+    <string name="conflict_keep_mine">Mera rakho</string>
+    <string name="conflict_keep_sheet">Sheet wala rakho</string>
+    <string name="conflict_resolved_local">Aapka badlav queue me rakha gaya</string>
+    <string name="conflict_resolved_remote">Sheet wala data rakh liya gaya</string>
+    <string name="photo_section_title">Bilti Photo (marzi se)</string>
+    <string name="photo_pick_gallery">Gallery se chuno</string>
+    <string name="photo_take_camera">Camera se kheecho</string>
+    <string name="photo_remove">Photo hatao</string>
+    <string name="photo_status_pending">Photo bhejni baaki</string>
+    <string name="photo_status_uploaded">Photo Drive par hai</string>
+    <string name="photo_status_failed">Photo fail — Dobara bhejo</string>
+    <string name="photo_compress_failed">Photo taiyaar nahi ho saki, bilti bina photo ke save hogi</string>
+    <string name="photo_preview_cd">Bilti photo</string>
+    <string name="photo_open_drive">Drive me photo kholo</string>
+    <string name="logout_pending_title">Abhi %1$d entry/photo bhejni baaki hai</string>
+    <string name="logout_pending_body">Agar abhi Logout karenge to phone par ruki hui (%1$d) entry/photo Google Sheet me nahi jayengi aur hat jayengi. Pehle net chalu karke sync hone dein.</string>
+    <string name="logout_anyway">Phir bhi Logout</string>
+    <string name="logout_stay">Ruko</string>
+    <string name="sync_done_all">Sab entry Sheet me bhej di gayin</string>
+    <string name="sync_need_auth">Sync ke liye dobara login/ijazat dein</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Ghar</string>
+    <string name="nav_bikri">Bikri</string>
+    <string name="nav_hisab">Hisab</string>
+    <string name="nav_kharcha">Kharcha</string>
+    <string name="nav_stock">Stock</string>
+    <string name="nav_settings">Settings</string>
+    <string name="action_add_bilti">Nayi Bilti</string>
+
+    <!-- Common status & actions -->
+    <string name="status_paid">Mil gaya</string>
+    <string name="status_due">Baaki</string>
+    <string name="status_advance">Advance</string>
+    <string name="status_amount_pending">Paisa bharna baaki</string>
+    <string name="status_no_photo">Photo nahi</string>
+    <string name="status_sync_pending">Bhej rahe hain</string>
+    <string name="status_sync_failed">Fail — Dobara bhejo</string>
+    <string name="status_stock_empty">KHATAM</string>
+    <string name="status_stock_low">KAM</string>
+    <string name="status_stock_ok">THEEK</string>
+    <string name="status_rate_unknown">pata nahi</string>
+    <string name="status_from_stock">[stock se]</string>
+    <string name="demo_badge">DEMO</string>
+    <string name="demo_banner_info">DEMO MODE — Sab naam aur data nakli hain. Sheet me kuch nahi jata.</string>
+
+    <string name="action_save">Save</string>
+    <string name="action_save_anyway">Phir bhi jodo</string>
+    <string name="action_cancel">Radd karo</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Kachra me daalo</string>
+    <string name="action_restore">Wapas lao</string>
+    <string name="action_retry">Dobara bhejo</string>
+    <string name="action_share">Share</string>
+    <string name="action_fix">Theek karo</string>
+    <string name="action_open_old">Purani kholo</string>
+    <string name="action_fill_amount">Paisa bharo</string>
+    <string name="action_see_entries">Ye entry dekho</string>
+    <string name="action_reset_filters">Filter hatao</string>
+
+    <!-- Date filters -->
+    <string name="filter_today">Aaj</string>
+    <string name="filter_this_month">Is mahine</string>
+    <string name="filter_this_fy">Is saal</string>
+    <string name="filter_all_time">Sab</string>
+    <string name="filter_custom_date">Apni tarikh</string>
+    <string name="filter_from_date">Kab se</string>
+    <string name="filter_to_date">Kab tak</string>
+
+    <!-- Ghar (Home) -->
+    <string name="home_total_bikri">Kul Bikri</string>
+    <string name="home_received">Mila</string>
+    <string name="home_due">Baaki</string>
+    <string name="home_total_weight">Kul Wajan</string>
+    <string name="home_today_card_title">Aaj ki Bikri</string>
+    <string name="home_today_entries">%1$d bilti</string>
+    <string name="home_pending_alert_title">%1$d bilti ka paisa bharna baaki</string>
+    <string name="home_pending_alert_action">Dekho aur bharo</string>
+    <string name="home_recent_title">Aakhri 5 Bilti</string>
+    <string name="home_empty_title">Abhi koi bilti nahi hai</string>
+    <string name="home_empty_body">Shuru karne ke liye apni pehli bikri bilti jodein.</string>
+    <string name="empty_bikri_cta">Pehli bilti jodo</string>
+
+    <!-- Bikri list & filters -->
+    <string name="bikri_search_hint">Party, Farm, Maal ya Bilti No khojo</string>
+    <string name="bikri_filter_pending_amount">Paisa khaali</string>
+    <string name="bikri_filter_has_due">Baaki hai</string>
+    <string name="bikri_filter_party">Party</string>
+    <string name="bikri_filter_farm">Farm</string>
+    <string name="bikri_filter_maal">Maal</string>
+    <string name="bikri_filter_all">Sab</string>
+    <string name="bikri_summary_bar">%1$d bilti · %2$s kg · %3$s</string>
+    <string name="bikri_summary_due">Baaki: %1$s</string>
+    <string name="bikri_bilti_no_label">Bilti #%1$s</string>
+    <string name="bikri_no_bilti_no">Bina No</string>
+    <string name="bikri_empty_filtered">Is filter me koi bilti nahi mili</string>
+    <string name="bikri_trash_chip">Kachra (%1$d)</string>
+    <string name="bilti_meta_peti_kg">%1$s peti · %2$s kg</string>
+
+    <!-- Bilti Detail -->
+    <string name="detail_title">Bilti Details</string>
+    <string name="detail_party">Party</string>
+    <string name="detail_farm">Farm</string>
+    <string name="detail_grahak">Grahak</string>
+    <string name="detail_date">Dinak</string>
+    <string name="detail_bilti_no">Bilti No</string>
+    <string name="detail_note">Note</string>
+    <string name="detail_variety_tag">Variety</string>
+    <string name="detail_chhat_tag">Chhat</string>
+    <string name="detail_maal_rate">Maal Rate (bina chhat): %1$s/kg</string>
+    <string name="detail_total_peti">Kul Peti</string>
+    <string name="detail_total_weight">Kul Wajan</string>
+    <string name="detail_total_amount">Kul Rakam</string>
+    <string name="detail_received">Parapat (Mila)</string>
+    <string name="detail_balance_due">Baaki</string>
+    <string name="detail_balance_advance">Advance</string>
+    <string name="detail_delete_title">Kachra me daalein?</string>
+    <string name="detail_delete_body">Ye bilti kisi jod me nahi ginegi. 30 din tak app me "Wapas lao" se wapas la sakte hain. Sheet se row kabhi nahi hategi.</string>
+    <string name="detail_fill_amount_title">Paisa bharo</string>
+    <string name="detail_line_amount_pending">Rakam khaali</string>
+
+    <!-- Bilti Form (Simple First) -->
+    <string name="form_title_new">Nayi Bilti</string>
+    <string name="form_title_edit">Bilti Edit</string>
+    <string name="form_date">Dinak</string>
+    <string name="form_party">Party</string>
+    <string name="form_farm">Farm</string>
+    <string name="form_grahak">Grahak (marzi se)</string>
+    <string name="form_bilti_no">Bilti No (marzi se)</string>
+    <string name="form_note">Note (marzi se)</string>
+    <string name="form_more_details">Grahak, Bilti No, Note</string>
+    <string name="form_hide_more_details">Kam dikhao</string>
+    <string name="form_maal">Maal</string>
+    <string name="form_variety">Variety (khaali chalegi)</string>
+    <string name="form_peti">Peti (50+90 chalega)</string>
+    <string name="form_wajan">Wajan kg (50+90 chalega)</string>
+    <string name="form_rate">Rate</string>
+    <string name="form_rakam">Rakam (Rs)</string>
+    <string name="form_rate_per_kg">per kg</string>
+    <string name="form_rate_per_peti">per peti</string>
+    <string name="form_parsed_hint">= %1$s</string>
+    <string name="form_add_variety">+ Variety jodo</string>
+    <string name="form_chhat_switch">Chhat hai</string>
+    <string name="form_chhat_label">Chhat line</string>
+    <string name="form_add_other_maal">+ Doosra maal jodo</string>
+    <string name="form_maal_subtotal">%1$s jod: %2$s peti · %3$s kg · %4$s</string>
+    <string name="form_parapat">Parapat (poori bilti ka)</string>
+    <string name="form_add_new_option">+ Naya jodo: %1$s</string>
+    <string name="form_update_rakam_prompt">Rakam bhi badlein? Nayi: %1$s</string>
+    <string name="form_update_rakam_yes">Badal do</string>
+    <string name="form_update_rakam_no">Purani rakho</string>
+    <string name="form_chhat_off_title">Chhat hatayein?</string>
+    <string name="form_chhat_off_body">Bhari hui Chhat line ka data hat jayega. Pakka hatana hai?</string>
+    <string name="form_edit_confirm_title">Badlav ki jaanch (Purana → Naya)</string>
+    <string name="form_edit_confirm_save">Pakka save karo</string>
+    <string name="form_draft_restored">Pichhla adhura form wapas aa gaya</string>
+    <string name="form_draft_discard">Saaf karo</string>
+    <string name="form_error_required">Party, Farm aur Maal zaroori hain</string>
+    <string name="form_error_invalid_number">Sahi ank likhein (jaise 50 ya 50+90)</string>
+    <string name="form_saved_demo">Demo me save ho gaya</string>
+
+    <!-- Pre-save warnings -->
+    <string name="warning_dialog_title">Save se pehle dekh lein</string>
+    <string name="warning_duplicate_bilti">Is Farm me Bilti No pehle se hai</string>
+    <string name="warning_rakam_eq_wajan">Rakam aur Wajan dono barabar hain (100 se upar)</string>
+    <string name="warning_parapat_gt_total">Parapat (mila paisa) Kul Rakam se zyada hai</string>
+    <string name="warning_future_date">Aage ki tarikh chuni gayi hai</string>
+    <string name="warning_old_date">1 saal se purani tarikh hai</string>
+    <string name="warning_unusual_weight">%1$s ka wajan aam se 3 guna alag hai</string>
+    <string name="warning_similar_name">Kya ye wahi hai: %1$s?</string>
+    <string name="warning_use_existing">Wahi rakho</string>
+    <string name="warning_keep_new">Naya jodo</string>
+
+    <!-- Hisab (Reports) -->
+    <string name="hisab_tab_party">Party</string>
+    <string name="hisab_tab_farm">Farm</string>
+    <string name="hisab_tab_maal">Maal</string>
+    <string name="hisab_tab_day">Din</string>
+    <string name="hisab_tab_month">Mahina</string>
+    <string name="hisab_entries_count">%1$d bilti</string>
+    <string name="hisab_maal_note">Jod sirf main Maal par hai. Variety aur Chhat ki alag report nahi banti.</string>
+    <string name="hisab_maal_rate_label">Rate (bina chhat): %1$s/kg</string>
+    <string name="hisab_empty">Is tarikh me koi report data nahi hai</string>
+    <string name="hisab_detail_title">%1$s ka Hisab</string>
+    <string name="hisab_grand_total">KUL JOD</string>
+
+    <!-- Kachra (Trash) -->
+    <string name="trash_title">Kachra (30 din wapas lao)</string>
+    <string name="trash_note">30 din sirf app me dikhane ke liye hai. Sheet se Kachra row apne aap kabhi nahi hategi.</string>
+    <string name="trash_empty">Kachra khaali hai</string>
+    <string name="trash_restored">Bilti wapas aa gayi</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_language">Bhasha</string>
+    <string name="settings_theme">Rang roop (Theme)</string>
+    <string name="theme_system">Phone jaisa</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="setting_wifi_only_photo">Sirf Wi-Fi par photo bhejo</string>
+    <string name="setting_wifi_only_photo_desc">Band hone par Wi-Fi aur mobile data dono se photo jayegi</string>
+    <string name="settings_trash">Kachra (Wapas lao)</string>
+    <string name="settings_reset_demo">Demo data dobara reset karo</string>
+    <string name="settings_reset_demo_done">Demo data reset ho gaya</string>
+    <string name="settings_about">App ke baare me</string>
+    <string name="settings_about_body">Version: %1$s\nPackage: %2$s\nSupport: %3$s</string>
+
+    <!-- Phase 5 module notices (no dead-end buttons) -->
+    <string name="phase5_kharcha_title">Kharcha (Phase 5)</string>
+    <string name="phase5_kharcha_body">Is phase me Demo ke saath Ghar, Bikri, Bilti Form aur Hisab taiyaar hain. Kharcha, Parapti aur Stock se [stock se] auto row Phase 5 me judengi.</string>
+    <string name="phase5_stock_title">Stock — Dawa aur Khad (Phase 5)</string>
+    <string name="phase5_stock_body">FIFO stock hisaab, unit badalna (kg/g, ltr/ml) aur kam stock alert ka engine Phase 1 me ban chuka hai. Is screen ko Phase 5 me joda jayega.</string>
+
+    <!-- Sync / domain messages -->
+    <string name="warning_dawa_stock_auto">Stock me likhi dawa apne aap judti hai, dobara mat likho.</string>
+    <string name="warning_conflict_edited">Ye entry kahin aur se badli hai</string>
+    <string name="warning_stock_insufficient">Sirf %1$s bacha hai</string>
+    <string name="warning_offline_queue">Offline - %1$d entry bhejni baaki</string>
+    <string name="trash_restore_window">30 din tak Wapas lao</string>
+
+    <!-- Units -->
+    <string name="unit_kg">kg</string>
+    <string name="unit_gram">gram</string>
+    <string name="unit_ltr">ltr</string>
+    <string name="unit_ml">ml</string>
+    <string name="unit_packet">packet</string>
+    <string name="unit_bori">bori</string>
+    <string name="unit_piece">piece</string>
+    <string name="unit_dabba">dabba</string>
+
+    <!-- Default master lists -->
+    <string name="default_maal_baigan">Baigan</string>
+    <string name="default_maal_amrud">Amrud</string>
+    <string name="default_maal_tamatar">Tamatar</string>
+    <string name="default_maal_mausami">Mausami</string>
+    <string name="default_maal_kohda">Kohda</string>
+    <string name="default_maal_mircha">Mircha</string>
+    <string name="default_maal_khira">Khira</string>
+    <string name="default_maal_kathal">Kathal</string>
+    <string name="default_maal_lauki">Lauki</string>
+    <string name="default_maal_gobhi">Gobhi</string>
+    <string name="default_maal_aloo">Aloo</string>
+    <string name="default_maal_pyaz">Pyaz</string>
+    <string name="default_maal_aam">Aam</string>
+    <string name="default_maal_kela">Kela</string>
+    <string name="default_maal_papita">Papita</string>
+    <string name="default_maal_nimbu">Nimbu</string>
+
+    <string name="default_bhag_mazdoori">Mazdoori</string>
+    <string name="default_bhag_dawa_khad">Dawa aur Khad</string>
+    <string name="default_bhag_beej">Beej</string>
+    <string name="default_bhag_gaadi_bhada">Gaadi bhada</string>
+    <string name="default_bhag_khana">Khana</string>
+    <string name="default_bhag_anya">Anya</string>
+
+    <!-- Phase 5: Kharcha & Parapti -->
+    <string name="kharcha_total_kharcha">Kul Kharcha</string>
+    <string name="kharcha_total_parapti">Kul Parapti</string>
+    <string name="kharcha_shesh">Shesh (Parapti - Kharcha)</string>
+    <string name="kharcha_bikri_separate_note">Bikri isme shamil nahi hai — Bikri alag tab me dikhti hai.</string>
+    <string name="kharcha_unknown_stock_note">Kuch dawa ka AAYA rate khaali hai, isliye uska daam "pata nahi" hai.</string>
+    <string name="kharcha_type_kharcha">Kharcha</string>
+    <string name="kharcha_type_parapti">Parapti</string>
+    <string name="kharcha_form_new">Naya Kharcha / Parapti</string>
+    <string name="kharcha_form_edit">Kharcha Edit</string>
+    <string name="kharcha_field_bhag">Bhag</string>
+    <string name="kharcha_field_vivaran">Vivaran (marzi se)</string>
+    <string name="kharcha_field_rakam">Rakam (Rs)</string>
+    <string name="kharcha_bill_photo">Bill Photo (marzi se)</string>
+    <string name="kharcha_open_drive_bill">Drive me bill kholo</string>
+    <string name="kharcha_stock_se_tag">[stock se]</string>
+    <string name="kharcha_stock_auto_note">Stock se apne aap juda (Kharcha tab me nahi likha jata)</string>
+    <string name="kharcha_empty">Is tarikh me koi Kharcha ya Parapti nahi hai</string>
+    <string name="kharcha_filter_all">Sab Farm</string>
+    <string name="kharcha_error_required">Farm, Bhag aur sahi Rakam zaroori hain</string>
+    <string name="kharcha_saved_demo">Demo me kharcha save hua</string>
+    <string name="kharcha_saved_queued">Kharcha phone par save — Sheet queue me joda gaya</string>
+    <string name="kharcha_trashed_queued">Kharcha Kachra me daala — Sheet se row nahi hategi</string>
+    <string name="kharcha_restored">Kharcha wapas aa gaya</string>
+    <string name="kharcha_delete_title">Kharcha Kachra me daalein?</string>
+    <string name="kharcha_delete_body">Ye entry Shesh me nahi ginegi. Sheet se row kabhi nahi hategi.</string>
+    <string name="kharcha_tab_entries">Kharcha &amp; Parapti</string>
+    <string name="kharcha_tab_trash">Kachra (%1$d)</string>
+
+    <!-- Phase 5: Stock (Dawa aur Khad) -->
+    <string name="stock_type_aaya">AAYA (Khareeda)</string>
+    <string name="stock_type_laga">LAGA (Istemaal)</string>
+    <string name="stock_form_new">Nayi Stock Entry</string>
+    <string name="stock_form_edit">Stock Edit</string>
+    <string name="stock_field_naam">Dawa / Khad ka naam</string>
+    <string name="stock_field_matra">Matra</string>
+    <string name="stock_field_unit">Unit</string>
+    <string name="stock_field_rate">Rate (per unit, khaali = pata nahi)</string>
+    <string name="stock_rate_unknown">pata nahi</string>
+    <string name="stock_health_khatam">KHATAM</string>
+    <string name="stock_health_kam">KAM</string>
+    <string name="stock_health_theek">THEEK</string>
+    <string name="stock_negative_warning">Stock minus me hai — purani AAYA/LAGA entry jaanchein</string>
+    <string name="stock_label_aaya">Aaya</string>
+    <string name="stock_label_laga">Laga</string>
+    <string name="stock_label_bacha">Bacha</string>
+    <string name="stock_label_laga_cost">Laga Kharcha</string>
+    <string name="stock_label_bacha_value">Bachi Keemat</string>
+    <string name="stock_section_balance">Bacha Stock (FIFO)</string>
+    <string name="stock_section_history">Aaya / Laga Itihaas</string>
+    <string name="stock_empty">Abhi koi Stock entry nahi hai</string>
+    <string name="stock_error_required">Farm, Naam aur sahi Matra zaroori hain</string>
+    <string name="stock_error_insufficient">Sirf %1$s bacha hai — isse zyada LAGA save nahi ho sakta</string>
+    <string name="stock_error_unit_mismatch">Unit alag hai — kg/gram ya ltr/ml hi badlein</string>
+    <string name="stock_saved_demo">Demo me stock save hua</string>
+    <string name="stock_saved_queued">Stock phone par save — Sheet queue me joda gaya</string>
+    <string name="stock_trashed_queued">Stock Kachra me daala — Sheet se row nahi hategi</string>
+    <string name="stock_restored">Stock entry wapas aa gayi</string>
+    <string name="stock_delete_title">Stock entry Kachra me daalein?</string>
+    <string name="stock_delete_body">FIFO dobara chalega. Sheet se row kabhi nahi hategi.</string>
+    <string name="stock_set_limit">Limit set karo</string>
+    <string name="stock_limit_dialog_title">%1$s ki kam-stock limit</string>
+    <string name="stock_limit_hint">Jab bacha isse kam ya barabar ho to KAM dikhega (%1$s)</string>
+    <string name="stock_limit_saved">Limit save ho gayi</string>
+    <string name="stock_limit_current">Limit: %1$s %2$s</string>
+    <string name="stock_unit_note">kg/gram aur ltr/ml aapas me badalte hain. Packet, bori, piece, dabba alag hi rehte hain.</string>
+    <string name="stock_tab_all">Sab</string>
+
+    <!-- Phase 5: Low stock notification setting (default OFF) -->
+    <string name="setting_low_stock_notif">Kam stock alert (Notification)</string>
+    <string name="setting_low_stock_notif_desc">Default band hai. Chalu hone par KHATAM/KAM dawa ki soochna aayegi.</string>
+    <string name="notif_channel_stock">Kam Stock Alert</string>
+    <string name="notif_low_stock_title">Stock kam / khatam hai</string>
+    <string name="notif_low_stock_body">%1$d dawa/khad kam ya khatam hain: %2$s</string>
+    <string name="notif_permission_denied">Notification ki ijazat nahi mili — switch band rahega</string>
+    <string name="cd_add_kharcha">Naya Kharcha ya Parapti jodo</string>
+    <string name="cd_add_stock">Nayi Stock entry jodo</string>
+
+    <!-- Phase 6: Jaanch screen -->
+    <string name="jaanch_title">Jaanch (Galti Dhundho)</string>
+    <string name="jaanch_settings_desc">Paisa khaali, dohra bilti no, kul alag, ajeeb tarikh, galat ank, minus stock</string>
+    <string name="jaanch_summary_issues">%1$d dikkat mili</string>
+    <string name="jaanch_all_clean_title">Sab theek hai!</string>
+    <string name="jaanch_all_clean_body">Abhi koi galti ya adhooree entry nahi mili.</string>
+    <string name="jaanch_fix_action">Theek karo</string>
+    <string name="jaanch_read_only_note">App apne aap kuch nahi badalta. Har entry par "Theek karo" dabakar khud sudharein.</string>
+    <string name="jaanch_issue_paisa_khaali">Paisa khaali hai</string>
+    <string name="jaanch_issue_bilti_no_dohra">Bilti No dohra hai</string>
+    <string name="jaanch_issue_kul_alag">Kul aur line ka jod alag</string>
+    <string name="jaanch_issue_ajeeb_tarikh">Ajeeb tarikh</string>
+    <string name="jaanch_issue_galat_ank">Sheet me galat ank</string>
+    <string name="jaanch_issue_stock_minus">Stock minus me hai</string>
+    <string name="jaanch_issue_paisa_khaali_desc">Is bilti ki ek ya zyada line me rate/rakam khaali hai.</string>
+    <string name="jaanch_issue_bilti_no_dohra_desc">Ek hi Farm me ye Bilti No ek se zyada baar hai.</string>
+    <string name="jaanch_issue_kul_alag_desc">Sheet ka Kul Rakam aur line ke jod me farq hai.</string>
+    <string name="jaanch_issue_ajeeb_tarikh_desc">Tarikh aane wale kal ki ya 1 saal se purani hai.</string>
+    <string name="jaanch_issue_galat_ank_desc">Sheet ke kisi number cell me text ya galat ank hai.</string>
+    <string name="jaanch_issue_stock_minus_desc">Purane badlav ke baad is dawa ka stock 0 se kam ho gaya.</string>
+
+    <!-- Phase 6: PDF & Share -->
+    <string name="action_pdf_share">PDF Share</string>
+    <string name="action_pdf_print">Print</string>
+    <string name="pdf_generating">PDF ban rahi hai...</string>
+    <string name="pdf_error">PDF nahi ban saki. Dobara koshish karein.</string>
+    <string name="pdf_demo_watermark">DEMO</string>
+    <string name="pdf_chooser_title">PDF bhejein (WhatsApp / Gmail / Print)</string>
+    <string name="pdf_print_job_name">FarmerBook PDF</string>
+    <string name="pdf_parchi_title">Bilti Parchi</string>
+    <string name="pdf_report_party_title">Party ka Hisaab</string>
+    <string name="pdf_report_farm_title">Farm ka Hisaab</string>
+    <string name="pdf_report_maal_title">Maal Report</string>
+    <string name="pdf_report_day_title">Roz ka Hisaab</string>
+    <string name="pdf_report_month_title">Maheene ka Hisaab</string>
+    <string name="pdf_report_kharcha_title">Kharcha aur Parapti Report</string>
+    <string name="pdf_report_stock_title">Stock Report (FIFO)</string>
+    <string name="pdf_filter_label">Filter: %1$s</string>
+    <string name="pdf_date_label">Tarikh: %1$s</string>
+    <string name="pdf_generated_on">Bani: %1$s</string>
+    <string name="pdf_page_label">Page %1$d / %2$d</string>
+    <string name="pdf_page_subtotal">Is page ka jod</string>
+    <string name="pdf_grand_total">KUL JOD</string>
+    <string name="pdf_col_maal">Maal</string>
+    <string name="pdf_col_peti">Peti</string>
+    <string name="pdf_col_wajan">Wajan (kg)</string>
+    <string name="pdf_col_rate">Rate</string>
+    <string name="pdf_col_rakam">Rakam</string>
+    <string name="pdf_col_name">Naam</string>
+    <string name="pdf_col_entries">Bilti</string>
+    <string name="pdf_col_mila">Mila</string>
+    <string name="pdf_col_baaki">Baaki</string>
+    <string name="pdf_col_date">Tarikh</string>
+    <string name="pdf_col_farm">Farm</string>
+    <string name="pdf_col_type">Prakar</string>
+    <string name="pdf_col_bhag">Bhag</string>
+    <string name="pdf_col_detail">Vivaran</string>
+    <string name="pdf_col_item">Dawa / Khad</string>
+    <string name="pdf_col_aaya">Aaya</string>
+    <string name="pdf_col_laga">Laga</string>
+    <string name="pdf_col_bacha">Bacha</string>
+    <string name="pdf_col_value">Keemat</string>
+    <string name="pdf_col_status">Haalat</string>
+    <string name="pdf_empty_rows">Is filter me koi entry nahi hai.</string>
+    <string name="pdf_maal_no_variety_note">Maal report me Variety aur Chhat alag nahi dikhte.</string>
+    <string name="pdf_parchi_rate_line">Rate: %1$s</string>
+    <string name="pdf_parchi_chhat_tag">Chhat</string>
+    <string name="pdf_parchi_advance">Advance</string>
+    <string name="pdf_parchi_due">Baaki</string>
+    <string name="pdf_kharcha_shesh">Shesh (Parapti - Kharcha)</string>
+    <string name="pdf_kharcha_bikri_note">Bikri isme shamil nahi hai.</string>
+    <string name="pdf_stock_unknown_rate">pata nahi</string>
+
+    <!-- Phase 6: Settings Business Branding, Open Sheet, Sync, Backup -->
+    <string name="settings_business_title">Vyapar ka Naam aur Logo</string>
+    <string name="settings_business_name_label">Vyapar / Mandi ka naam</string>
+    <string name="settings_business_name_hint">PDF parchi aur report ke upar ye naam aur logo dikhega</string>
+    <string name="settings_business_save">Naam save karo</string>
+    <string name="settings_business_saved">Vyapar ka naam save ho gaya</string>
+    <string name="settings_business_logo">Logo (marzi se)</string>
+    <string name="settings_logo_pick">Logo chuno</string>
+    <string name="settings_logo_remove">Logo hatao</string>
+    <string name="settings_logo_updated">Logo update ho gaya</string>
+    <string name="settings_open_sheet">Meri Sheet kholo</string>
+    <string name="settings_open_sheet_error">Sheet link khul nahi saka</string>
+    <string name="settings_sync_status_title">Sync ki haalat</string>
+    <string name="settings_sync_status_all_ok">Sab data Google Sheet me safe hai</string>
+    <string name="settings_sync_status_pending">%1$d entry, %2$d photo, %3$d takrav baaki hain</string>
+    <string name="settings_sync_status_offline">Offline — net aane par apne aap bhejega</string>
+    <string name="settings_backup_title">Backup Copy</string>
+    <string name="settings_backup_desc">Apni Google Drive me is Sheet ki ek aur safe copy banao</string>
+    <string name="settings_backup_btn">Backup copy banao</string>
+    <string name="settings_backup_success">Drive me backup copy ban gayi</string>
+    <string name="settings_backup_failed">Backup copy nahi ban saki. Net aur ijazat jaanchein.</string>
+    <string name="settings_backup_demo_note">Backup sirf asli Google Sheet mode me chalta hai.</string>
+
+    <!-- Phase 7: Backup isolation, Privacy links & Account Delete -->
+    <string name="sheet_backup_not_allowed">Ye Backup copy hai. App backup copy par nahi likhti — kripya apni asli Sheet chunein.</string>
+    <string name="settings_privacy_policy">Privacy Policy</string>
+    <string name="settings_account_delete_page">Account Delete jankari (web)</string>
+    <string name="settings_link_open_error">Link khul nahi saka</string>
+    <string name="settings_revoke_google_hint">Google account se access hatane ke liye myaccount.google.com/permissions kholein.</string>
+    <string name="settings_open_google_permissions">Google permissions kholein</string>
+    <string name="account_delete_card_title">Account aur data hatayein</string>
+    <string name="account_delete_card_desc">Phone se saara local data aur session mit jayega. Google Drive ki Sheet aur photo alag se poochkar hi trash me jayenge.</string>
+    <string name="account_delete_btn">Account delete karo</string>
+    <string name="account_delete_confirm_title">Phone ka data mitayein?</string>
+    <string name="account_delete_confirm_body">Is phone se FarmerBook ka cache, pending photo, business logo aur Google login hat jayega. Agle kadam me hum alag se poochenge ki Drive ki Sheet aur photo rehne dein ya trash me daalein.</string>
+    <string name="account_delete_pending_warning">Dhyan dein: %1$d entry ya photo abhi Sheet me bhejne baaki hain! Abhi delete karne par wo unsent entry mit sakti hain.</string>
+    <string name="account_delete_confirm_btn">Aage badho (Phone saaf karo)</string>
+    <string name="account_delete_cancel_btn">Rehne do</string>
+    <string name="account_delete_drive_title">Google Drive ki Sheet aur photo ka kya karein?</string>
+    <string name="account_delete_drive_body">Default: Drive me surakshit rehne do. Agar aap Trash me daalna chahte hain to hi neeche wala doosra button chunein (30 din tak Drive Trash se wapas la sakte hain).</string>
+    <string name="account_delete_drive_keep_default">Drive me rehne do (Recommended)</string>
+    <string name="account_delete_drive_trash">Sheet aur photo Trash me daalo</string>
+    <string name="account_delete_in_progress">Account saaf ho raha hai…</string>
+    <string name="account_delete_done_kept">Phone ka data aur login saaf ho gaya. Aapki Drive Sheet aur photo surakshit hain.</string>
+    <string name="account_delete_done_trashed">Phone ka data saaf ho gaya aur Drive Sheet/photo Trash me daal diye gaye.</string>
+    <string name="account_delete_done_trash_partial">Phone ka data saaf ho gaya, par kuch Drive files Trash me nahi ja sakin. Drive kholkar jaanch lein.</string>
+</resources>

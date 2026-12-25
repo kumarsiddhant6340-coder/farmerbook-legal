@@ -1,0 +1,556 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App identity -->
+    <string name="app_name">FarmerBook</string>
+    <string name="play_store_title">FarmerBook: बिक्री हिसाब</string>
+    <string name="app_tagline">बिक्री, खर्च और स्टॉक — आपके गूगल ड्राइव में</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_app_logo">FarmerBook बही-खाता और पत्ती लोगो</string>
+    <string name="cd_back">पीछे जाएँ</string>
+    <string name="cd_close">बंद करें</string>
+    <string name="cd_settings">सेटिंग्स खोलें</string>
+    <string name="cd_search">खोजें</string>
+    <string name="cd_clear_search">खोज साफ़ करें</string>
+    <string name="cd_add_bilti">नई बिल्टी जोड़ें</string>
+    <string name="cd_pick_date">तारीख चुनें</string>
+    <string name="cd_remove_line">लाइन हटाएँ</string>
+    <string name="cd_remove_maal">माल कार्ड हटाएँ</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_lang_title">अपनी भाषा चुनें</string>
+    <string name="onboarding_lang_subtitle">बाद में सेटिंग्स से कभी भी बदल सकते हैं। डिफ़ॉल्ट Hinglish है।</string>
+    <string name="lang_hinglish">Hinglish</string>
+    <string name="lang_hindi">हिंदी (Hindi)</string>
+    <string name="lang_english">English</string>
+    <string name="onboarding_next">आगे बढ़ें</string>
+    <string name="onboarding_card1_title">बिक्री का पक्का हिसाब</string>
+    <string name="onboarding_card1_body">एक माल या कई माल, वैरायटी और छाँट — सब एक ही बिल्टी में। पेटी, वजन, रेट और बाकी अपने आप गिनेगा।</string>
+    <string name="onboarding_card2_title">डेटा सिर्फ़ आपके पास</string>
+    <string name="onboarding_card2_body">कोई सर्वर नहीं, कोई ट्रैकिंग नहीं। आपका सारा हिसाब आपके अपने गूगल ड्राइव की शीट में सुरक्षित रहेगा।</string>
+    <string name="onboarding_card3_title">ऑफ़लाइन और बिना टेंशन</string>
+    <string name="onboarding_card3_body">नेट न हो तब भी एंट्री सेव होगी। नेट आते ही भेज देगा। पहले डेमो चला कर देखें।</string>
+    <string name="onboarding_try_demo">डेमो देखें</string>
+    <string name="onboarding_start_google">Google से शुरू करें</string>
+    <string name="onboarding_google_phase3_title">Google लॉगिन और Drive सेटअप</string>
+    <string name="onboarding_google_phase3_body">Google लॉगिन के बाद आपका हिसाब आपके अपने Drive की शीट में रहेगा।</string>
+    <string name="action_ok">ठीक है</string>
+
+    <!-- Phase 3: Google Login, Drive permission & Sheet setup -->
+    <string name="auth_client_id_missing">Google Cloud Client ID अभी जोड़ा नहीं गया है। पहले Cloud सेटअप पूरा करें, तब तक डेमो देखें।</string>
+    <string name="auth_drive_permission_title">Google Drive की अनुमति</string>
+    <string name="auth_allow_drive">अनुमति दें</string>
+    <string name="auth_retry_drive">दोबारा अनुमति दें</string>
+    <string name="auth_drive_denied_title">Drive की अनुमति नहीं मिली</string>
+    <string name="auth_drive_denied_body">बिना Drive अनुमति के आपकी Google शीट खुल या बन नहीं सकती। ऐप सिर्फ़ अपनी बनाई फ़ाइल देख सकती है।</string>
+    <string name="auth_login_failed">Google लॉगिन पूरा नहीं हो सका। दोबारा कोशिश करें।</string>
+    <string name="auth_signing_in">Google से जोड़ रहे हैं…</string>
+    <string name="auth_token_expired">लॉगिन की अवधि समाप्त हो गई। दोबारा लॉगिन/अनुमति दें।</string>
+    <string name="auth_err_code_label">त्रुटि कोड: %1$s</string>
+    <string name="auth_err_dev_error">Google Cloud सेटअप मैच नहीं हुआ: पैकेज नाम (in.farmerbook.app), SHA-1 या Web Client ID जाँचें।</string>
+    <string name="auth_err_no_credential">इस फ़ोन में लॉगिन के लिए सही Google खाता नहीं मिला या टेस्ट यूज़र जोड़ा नहीं गया है।</string>
+    <string name="auth_err_network">इंटरनेट या Google सर्वर से संपर्क नहीं हो पाया। नेट जाँचकर दोबारा कोशिश करें।</string>
+    <string name="auth_err_unsupported">इस फ़ोन में Google Play Services पुराना है या Credential Manager समर्थित नहीं है।</string>
+    <string name="auth_err_consent_cancelled">आपने Drive की अनुमति वाला बॉक्स बंद/रद्द कर दिया।</string>
+    <string name="auth_err_token_empty">Google ने लॉगिन टोकन खाली भेजा। Data Access में drive.file स्कोप और टेस्ट यूज़र जाँचें।</string>
+    <string name="auth_err_detail_line">कारण: %1$s</string>
+    <string name="sheet_searching">आपके Drive में पुरानी शीट ढूँढ रहे हैं…</string>
+    <string name="sheet_setup_title">नई हिसाब शीट बनाएँ</string>
+    <string name="sheet_setup_subtitle">इस Gmail पर पुरानी FarmerBook शीट नहीं मिली। व्यापार का नाम लिखकर नई शीट बनाएँ:</string>
+    <string name="sheet_business_name_label">व्यापार का नाम</string>
+    <string name="sheet_create_btn">नई शीट बनाएँ</string>
+    <string name="sheet_creating">Drive में शीट और फोटो फ़ोल्डर बन रहा है…</string>
+    <string name="sheet_picker_title">एक से ज़्यादा शीट मिलीं</string>
+    <string name="sheet_picker_body">जिस शीट से जोड़ना है उसे चुनें:</string>
+    <string name="sheet_trashed_title">पुरानी शीट Trash में है</string>
+    <string name="sheet_trashed_body">आपके Google Drive Trash में "%1$s" मिली। Google Drive ऐप खोलकर Trash से "Restore" करें, फिर "दोबारा ढूँढें" दबाएँ।</string>
+    <string name="sheet_missing_or_revoked_title">शीट नहीं मिली या अनुमति हट गई</string>
+    <string name="sheet_missing_or_revoked_body">पुरानी शीट हटा दी गई है या Drive की अनुमति बंद कर दी गई है।</string>
+    <string name="sheet_retry_search">दोबारा ढूँढें</string>
+    <string name="sheet_reading">शीट से डेटा पढ़ रहे हैं…</string>
+    <string name="sheet_connected_badge">शीट</string>
+    <string name="sheet_connected_info">Google शीट जुड़ी हुई है: %1$s</string>
+    <string name="sheet_readonly_phase3_title">सेव/एडिट चरण 4 में</string>
+    <string name="sheet_readonly_phase3_body">चरण 3 में असली Google शीट बनाना और पढ़ना चालू है। असली शीट में सेव, एडिट और ऑफ़लाइन क्यू चरण 4 में चालू होगा।</string>
+    <string name="sheet_refresh_done">शीट से नया डेटा पढ़ लिया</string>
+    <string name="sheet_error_network">नेट नहीं मिल रहा या Google जवाब नहीं दे रहा। दोबारा कोशिश करें।</string>
+    <string name="sheet_error_duplicate_guard">शीट पहले से बन रही है, कृपया रुकें…</string>
+    <string name="sheet_raw_errors_note">शीट में %1$d गलत अंक मिले (जाँच के लिए अलग रखे हैं)।</string>
+    <string name="settings_account_title">Google खाता</string>
+    <string name="settings_sheet_label">शीट: %1$s</string>
+    <string name="settings_refresh_sheet">शीट रीफ़्रेश करें</string>
+    <string name="settings_logout">लॉगआउट</string>
+    <string name="settings_switch_to_demo">डेमो मोड में जाएँ</string>
+    <string name="action_refresh">रीफ़्रेश</string>
+
+    <!-- Phase 4: Real Sheet Save, Offline Queue, Conflict & Photo -->
+    <string name="form_saved_queued">फ़ोन पर सेव हो गया — शीट में भेजने के लिए क्यू में जोड़ा गया</string>
+    <string name="detail_trashed_queued">कचरे में डाल दिया — शीट से रो कभी नहीं हटेगी</string>
+    <string name="sync_banner_pending">%1$d एंट्री भेजनी बाकी</string>
+    <string name="sync_banner_offline_pending">ऑफ़लाइन - %1$d एंट्री भेजनी बाकी</string>
+    <string name="sync_banner_photos_pending">%1$d फ़ोटो भेजनी बाकी</string>
+    <string name="sync_banner_failed">सिंक फ़ेल — दोबारा भेजें (%1$d)</string>
+    <string name="sync_banner_conflict">%1$d एंट्री में टकराव (शीट में भी बदली गई)</string>
+    <string name="sync_banner_syncing">शीट में भेज रहे हैं…</string>
+    <string name="sync_action_sync_now">अभी भेजें</string>
+    <string name="sync_action_review_conflict">देखें</string>
+    <string name="sync_status_synced">शीट में पक्का सेव</string>
+    <string name="sync_status_pending">भेजना बाकी</string>
+    <string name="sync_status_failed">फ़ेल — दोबारा भेजें</string>
+    <string name="sync_status_conflict">टकराव (Rev अलग)</string>
+    <string name="conflict_dialog_title">यह एंट्री शीट में कहीं और से बदली है</string>
+    <string name="conflict_local_label">आपका नया (Rev %1$d)</string>
+    <string name="conflict_remote_label">शीट वाला (Rev %1$d)</string>
+    <string name="conflict_keep_mine">मेरा रखो</string>
+    <string name="conflict_keep_sheet">शीट वाला रखो</string>
+    <string name="conflict_resolved_local">आपका बदलाव क्यू में रखा गया</string>
+    <string name="conflict_resolved_remote">शीट वाला डेटा रख लिया गया</string>
+    <string name="photo_section_title">बिल्टी फ़ोटो (मर्ज़ी से)</string>
+    <string name="photo_pick_gallery">गैलरी से चुनें</string>
+    <string name="photo_take_camera">कैमरे से खींचें</string>
+    <string name="photo_remove">फ़ोटो हटाएँ</string>
+    <string name="photo_status_pending">फ़ोटो भेजनी बाकी</string>
+    <string name="photo_status_uploaded">फ़ोटो Drive पर है</string>
+    <string name="photo_status_failed">फ़ोटो फ़ेल — दोबारा भेजें</string>
+    <string name="photo_compress_failed">फ़ोटो तैयार नहीं हो सकी, बिल्टी बिना फ़ोटो के सेव होगी</string>
+    <string name="photo_preview_cd">बिल्टी फ़ोटो</string>
+    <string name="photo_open_drive">Drive में फ़ोटो खोलें</string>
+    <string name="logout_pending_title">अभी %1$d एंट्री/फ़ोटो भेजनी बाकी है</string>
+    <string name="logout_pending_body">अगर अभी लॉगआउट करेंगे तो फ़ोन पर रुकी हुई (%1$d) एंट्री/फ़ोटो Google शीट में नहीं जाएँगी और हट जाएँगी। पहले नेट चालू करके सिंक होने दें।</string>
+    <string name="logout_anyway">फिर भी लॉगआउट</string>
+    <string name="logout_stay">रुकें</string>
+    <string name="sync_done_all">सभी एंट्री शीट में भेज दी गईं</string>
+    <string name="sync_need_auth">सिंक के लिए दोबारा लॉगिन/अनुमति दें</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">घर</string>
+    <string name="nav_bikri">बिक्री</string>
+    <string name="nav_hisab">हिसाब</string>
+    <string name="nav_kharcha">खर्च</string>
+    <string name="nav_stock">स्टॉक</string>
+    <string name="nav_settings">सेटिंग्स</string>
+    <string name="action_add_bilti">नई बिल्टी</string>
+
+    <!-- Common status & actions -->
+    <string name="status_paid">मिल गया</string>
+    <string name="status_due">बाकी</string>
+    <string name="status_advance">एडवांस</string>
+    <string name="status_amount_pending">पैसा भरना बाकी</string>
+    <string name="status_no_photo">फोटो नहीं</string>
+    <string name="status_sync_pending">भेज रहे हैं</string>
+    <string name="status_sync_failed">असफल — दोबारा भेजें</string>
+    <string name="status_stock_empty">ख़त्म</string>
+    <string name="status_stock_low">कम</string>
+    <string name="status_stock_ok">ठीक</string>
+    <string name="status_rate_unknown">पता नहीं</string>
+    <string name="status_from_stock">[स्टॉक से]</string>
+    <string name="demo_badge">डेमो</string>
+    <string name="demo_banner_info">डेमो मोड — सब नाम और डेटा नकली हैं। शीट में कुछ नहीं जाता।</string>
+
+    <string name="action_save">सेव करें</string>
+    <string name="action_save_anyway">फिर भी जोड़ें</string>
+    <string name="action_cancel">रद्द करें</string>
+    <string name="action_edit">बदलें</string>
+    <string name="action_delete">कचरे में डालें</string>
+    <string name="action_restore">वापस लाएँ</string>
+    <string name="action_retry">दोबारा भेजें</string>
+    <string name="action_share">शेयर</string>
+    <string name="action_fix">ठीक करें</string>
+    <string name="action_open_old">पुरानी खोलें</string>
+    <string name="action_fill_amount">पैसा भरें</string>
+    <string name="action_see_entries">ये एंट्री देखें</string>
+    <string name="action_reset_filters">फ़िल्टर हटाएँ</string>
+
+    <!-- Date filters -->
+    <string name="filter_today">आज</string>
+    <string name="filter_this_month">इस महीने</string>
+    <string name="filter_this_fy">इस साल</string>
+    <string name="filter_all_time">सब</string>
+    <string name="filter_custom_date">अपनी तारीख</string>
+    <string name="filter_from_date">कब से</string>
+    <string name="filter_to_date">कब तक</string>
+
+    <!-- Ghar (Home) -->
+    <string name="home_total_bikri">कुल बिक्री</string>
+    <string name="home_received">मिला</string>
+    <string name="home_due">बाकी</string>
+    <string name="home_total_weight">कुल वजन</string>
+    <string name="home_today_card_title">आज की बिक्री</string>
+    <string name="home_today_entries">%1$d बिल्टी</string>
+    <string name="home_pending_alert_title">%1$d बिल्टी का पैसा भरना बाकी</string>
+    <string name="home_pending_alert_action">देखें और भरें</string>
+    <string name="home_recent_title">आखिरी 5 बिल्टी</string>
+    <string name="home_empty_title">अभी कोई बिल्टी नहीं है</string>
+    <string name="home_empty_body">शुरू करने के लिए अपनी पहली बिक्री बिल्टी जोड़ें।</string>
+    <string name="empty_bikri_cta">पहली बिल्टी जोड़ें</string>
+
+    <!-- Bikri list & filters -->
+    <string name="bikri_search_hint">पार्टी, फार्म, माल या बिल्टी नंबर खोजें</string>
+    <string name="bikri_filter_pending_amount">पैसा खाली</string>
+    <string name="bikri_filter_has_due">बाकी है</string>
+    <string name="bikri_filter_party">पार्टी</string>
+    <string name="bikri_filter_farm">फार्म</string>
+    <string name="bikri_filter_maal">माल</string>
+    <string name="bikri_filter_all">सब</string>
+    <string name="bikri_summary_bar">%1$d बिल्टी · %2$s किग्रा · %3$s</string>
+    <string name="bikri_summary_due">बाकी: %1$s</string>
+    <string name="bikri_bilti_no_label">बिल्टी #%1$s</string>
+    <string name="bikri_no_bilti_no">बिना नंबर</string>
+    <string name="bikri_empty_filtered">इस फ़िल्टर में कोई बिल्टी नहीं मिली</string>
+    <string name="bikri_trash_chip">कचरा (%1$d)</string>
+    <string name="bilti_meta_peti_kg">%1$s पेटी · %2$s किग्रा</string>
+
+    <!-- Bilti Detail -->
+    <string name="detail_title">बिल्टी विवरण</string>
+    <string name="detail_party">पार्टी</string>
+    <string name="detail_farm">फार्म</string>
+    <string name="detail_grahak">ग्राहक</string>
+    <string name="detail_date">दिनांक</string>
+    <string name="detail_bilti_no">बिल्टी नंबर</string>
+    <string name="detail_note">नोट</string>
+    <string name="detail_variety_tag">वैरायटी</string>
+    <string name="detail_chhat_tag">छाँट</string>
+    <string name="detail_maal_rate">माल रेट (बिना छाँट): %1$s/किग्रा</string>
+    <string name="detail_total_peti">कुल पेटी</string>
+    <string name="detail_total_weight">कुल वजन</string>
+    <string name="detail_total_amount">कुल रकम</string>
+    <string name="detail_received">प्राप्त (मिला)</string>
+    <string name="detail_balance_due">बाकी</string>
+    <string name="detail_balance_advance">एडवांस</string>
+    <string name="detail_delete_title">कचरे में डालें?</string>
+    <string name="detail_delete_body">यह बिल्टी किसी जोड़ में नहीं गिनेगी। 30 दिन तक ऐप में "वापस लाएँ" से वापस ला सकते हैं। शीट से रो कभी नहीं हटेगी।</string>
+    <string name="detail_fill_amount_title">पैसा भरें</string>
+    <string name="detail_line_amount_pending">रकम खाली</string>
+
+    <!-- Bilti Form (Simple First) -->
+    <string name="form_title_new">नई बिल्टी</string>
+    <string name="form_title_edit">बिल्टी बदलें</string>
+    <string name="form_date">दिनांक</string>
+    <string name="form_party">पार्टी</string>
+    <string name="form_farm">फार्म</string>
+    <string name="form_grahak">ग्राहक (मर्ज़ी से)</string>
+    <string name="form_bilti_no">बिल्टी नंबर (मर्ज़ी से)</string>
+    <string name="form_note">नोट (मर्ज़ी से)</string>
+    <string name="form_more_details">ग्राहक, बिल्टी नंबर, नोट</string>
+    <string name="form_hide_more_details">कम दिखाएँ</string>
+    <string name="form_maal">माल</string>
+    <string name="form_variety">वैरायटी (खाली चलेगी)</string>
+    <string name="form_peti">पेटी (50+90 चलेगा)</string>
+    <string name="form_wajan">वजन किग्रा (50+90 चलेगा)</string>
+    <string name="form_rate">रेट</string>
+    <string name="form_rakam">रकम (Rs)</string>
+    <string name="form_rate_per_kg">प्रति किग्रा</string>
+    <string name="form_rate_per_peti">प्रति पेटी</string>
+    <string name="form_parsed_hint">= %1$s</string>
+    <string name="form_add_variety">+ वैरायटी जोड़ें</string>
+    <string name="form_chhat_switch">छाँट है</string>
+    <string name="form_chhat_label">छाँट लाइन</string>
+    <string name="form_add_other_maal">+ दूसरा माल जोड़ें</string>
+    <string name="form_maal_subtotal">%1$s जोड़: %2$s पेटी · %3$s किग्रा · %4$s</string>
+    <string name="form_parapat">प्राप्त (पूरी बिल्टी का)</string>
+    <string name="form_add_new_option">+ नया जोड़ें: %1$s</string>
+    <string name="form_update_rakam_prompt">रकम भी बदलें? नई: %1$s</string>
+    <string name="form_update_rakam_yes">बदल दें</string>
+    <string name="form_update_rakam_no">पुरानी रखें</string>
+    <string name="form_chhat_off_title">छाँट हटाएँ?</string>
+    <string name="form_chhat_off_body">भरी हुई छाँट लाइन का डेटा हट जाएगा। पक्का हटाना है?</string>
+    <string name="form_edit_confirm_title">बदलाव की जाँच (पुराना → नया)</string>
+    <string name="form_edit_confirm_save">पक्का सेव करें</string>
+    <string name="form_draft_restored">पिछला अधूरा फॉर्म वापस आ गया</string>
+    <string name="form_draft_discard">साफ़ करें</string>
+    <string name="form_error_required">पार्टी, फार्म और माल ज़रूरी हैं</string>
+    <string name="form_error_invalid_number">सही अंक लिखें (जैसे 50 या 50+90)</string>
+    <string name="form_saved_demo">डेमो में सेव हो गया</string>
+
+    <!-- Pre-save warnings -->
+    <string name="warning_dialog_title">सेव से पहले देख लें</string>
+    <string name="warning_duplicate_bilti">इस फार्म में बिल्टी नंबर पहले से है</string>
+    <string name="warning_rakam_eq_wajan">रकम और वजन दोनों बराबर हैं (100 से ऊपर)</string>
+    <string name="warning_parapat_gt_total">प्राप्त पैसा कुल रकम से ज़्यादा है</string>
+    <string name="warning_future_date">आगे की तारीख चुनी गई है</string>
+    <string name="warning_old_date">1 साल से पुरानी तारीख है</string>
+    <string name="warning_unusual_weight">%1$s का वजन आम से 3 गुना अलग है</string>
+    <string name="warning_similar_name">क्या यह वही है: %1$s?</string>
+    <string name="warning_use_existing">वही रखें</string>
+    <string name="warning_keep_new">नया जोड़ें</string>
+
+    <!-- Hisab (Reports) -->
+    <string name="hisab_tab_party">पार्टी</string>
+    <string name="hisab_tab_farm">फार्म</string>
+    <string name="hisab_tab_maal">माल</string>
+    <string name="hisab_tab_day">दिन</string>
+    <string name="hisab_tab_month">महीना</string>
+    <string name="hisab_entries_count">%1$d बिल्टी</string>
+    <string name="hisab_maal_note">जोड़ सिर्फ़ मुख्य माल पर है। वैरायटी और छाँट की अलग रिपोर्ट नहीं बनती।</string>
+    <string name="hisab_maal_rate_label">रेट (बिना छाँट): %1$s/किग्रा</string>
+    <string name="hisab_empty">इस तारीख में कोई रिपोर्ट डेटा नहीं है</string>
+    <string name="hisab_detail_title">%1$s का हिसाब</string>
+    <string name="hisab_grand_total">कुल जोड़</string>
+
+    <!-- Kachra (Trash) -->
+    <string name="trash_title">कचरा (30 दिन वापस लाएँ)</string>
+    <string name="trash_note">30 दिन सिर्फ़ ऐप में दिखाने के लिए है। शीट से कचरा रो अपने आप कभी नहीं हटेगी।</string>
+    <string name="trash_empty">कचरा खाली है</string>
+    <string name="trash_restored">बिल्टी वापस आ गई</string>
+
+    <!-- Settings -->
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="settings_language">भाषा</string>
+    <string name="settings_theme">रंग रूप (थीम)</string>
+    <string name="theme_system">फोन जैसा</string>
+    <string name="theme_light">लाइट</string>
+    <string name="theme_dark">डार्क</string>
+    <string name="setting_wifi_only_photo">सिर्फ़ Wi-Fi पर फोटो भेजें</string>
+    <string name="setting_wifi_only_photo_desc">बंद होने पर Wi-Fi और मोबाइल डेटा दोनों से फोटो जाएगी</string>
+    <string name="settings_trash">कचरा (वापस लाएँ)</string>
+    <string name="settings_reset_demo">डेमो डेटा दोबारा रीसेट करें</string>
+    <string name="settings_reset_demo_done">डेमो डेटा रीसेट हो गया</string>
+    <string name="settings_about">ऐप के बारे में</string>
+    <string name="settings_about_body">संस्करण: %1$s\nपैकेज: %2$s\nसहायता: %3$s</string>
+
+    <!-- Phase 5 module notices -->
+    <string name="phase5_kharcha_title">खर्च (चरण 5)</string>
+    <string name="phase5_kharcha_body">इस चरण में डेमो के साथ घर, बिक्री, बिल्टी फॉर्म और हिसाब तैयार हैं। खर्च, प्राप्ति और स्टॉक से [स्टॉक से] रो चरण 5 में जुड़ेंगी।</string>
+    <string name="phase5_stock_title">स्टॉक — दवा और खाद (चरण 5)</string>
+    <string name="phase5_stock_body">FIFO स्टॉक हिसाब, यूनिट बदलाव (kg/g, ltr/ml) और कम स्टॉक अलर्ट का इंजन चरण 1 में बन चुका है। यह स्क्रीन चरण 5 में जुड़ेगी।</string>
+
+    <!-- Sync / domain messages -->
+    <string name="warning_dawa_stock_auto">स्टॉक में लिखी दवा अपने आप जुड़ती है, दोबारा मत लिखें।</string>
+    <string name="warning_conflict_edited">यह एंट्री कहीं और से बदली है</string>
+    <string name="warning_stock_insufficient">सिर्फ़ %1$s बचा है</string>
+    <string name="warning_offline_queue">ऑफ़लाइन - %1$d एंट्री भेजनी बाकी</string>
+    <string name="trash_restore_window">30 दिन तक वापस लाएँ</string>
+
+    <!-- Units -->
+    <string name="unit_kg">किग्रा</string>
+    <string name="unit_gram">ग्राम</string>
+    <string name="unit_ltr">लीटर</string>
+    <string name="unit_ml">मिली</string>
+    <string name="unit_packet">पैकेट</string>
+    <string name="unit_bori">बोरी</string>
+    <string name="unit_piece">पीस</string>
+    <string name="unit_dabba">डब्बा</string>
+
+    <!-- Default master lists -->
+    <string name="default_maal_baigan">बैंगन</string>
+    <string name="default_maal_amrud">अमरूद</string>
+    <string name="default_maal_tamatar">टमाटर</string>
+    <string name="default_maal_mausami">मौसमी</string>
+    <string name="default_maal_kohda">कोहड़ा</string>
+    <string name="default_maal_mircha">मिर्च</string>
+    <string name="default_maal_khira">खीरा</string>
+    <string name="default_maal_kathal">कटहल</string>
+    <string name="default_maal_lauki">लौकी</string>
+    <string name="default_maal_gobhi">गोभी</string>
+    <string name="default_maal_aloo">आलू</string>
+    <string name="default_maal_pyaz">प्याज</string>
+    <string name="default_maal_aam">आम</string>
+    <string name="default_maal_kela">केला</string>
+    <string name="default_maal_papita">पपीता</string>
+    <string name="default_maal_nimbu">नींबू</string>
+
+    <string name="default_bhag_mazdoori">मजदूरी</string>
+    <string name="default_bhag_dawa_khad">दवा और खाद</string>
+    <string name="default_bhag_beej">बीज</string>
+    <string name="default_bhag_gaadi_bhada">गाड़ी भाड़ा</string>
+    <string name="default_bhag_khana">खाना</string>
+    <string name="default_bhag_anya">अन्य</string>
+
+    <!-- Phase 5: Kharcha & Parapti -->
+    <string name="kharcha_total_kharcha">कुल खर्चा</string>
+    <string name="kharcha_total_parapti">कुल प्राप्ति</string>
+    <string name="kharcha_shesh">शेष (प्राप्ति - खर्चा)</string>
+    <string name="kharcha_bikri_separate_note">बिक्री इसमें शामिल नहीं है — बिक्री अलग टैब में दिखती है।</string>
+    <string name="kharcha_unknown_stock_note">कुछ दवा का आया रेट खाली है, इसलिए उसका दाम "पता नहीं" है।</string>
+    <string name="kharcha_type_kharcha">खर्चा</string>
+    <string name="kharcha_type_parapti">प्राप्ति</string>
+    <string name="kharcha_form_new">नया खर्चा / प्राप्ति</string>
+    <string name="kharcha_form_edit">खर्चा एडिट</string>
+    <string name="kharcha_field_bhag">भाग</string>
+    <string name="kharcha_field_vivaran">विवरण (मर्जी से)</string>
+    <string name="kharcha_field_rakam">रकम (Rs)</string>
+    <string name="kharcha_bill_photo">बिल फोटो (मर्जी से)</string>
+    <string name="kharcha_open_drive_bill">ड्राइव में बिल खोलें</string>
+    <string name="kharcha_stock_se_tag">[stock se]</string>
+    <string name="kharcha_stock_auto_note">स्टॉक से अपने आप जुड़ा (खर्चा टैब में नहीं लिखा जाता)</string>
+    <string name="kharcha_empty">इस तारीख में कोई खर्चा या प्राप्ति नहीं है</string>
+    <string name="kharcha_filter_all">सब फार्म</string>
+    <string name="kharcha_error_required">फार्म, भाग और सही रकम ज़रूरी हैं</string>
+    <string name="kharcha_saved_demo">डेमो में खर्चा सेव हुआ</string>
+    <string name="kharcha_saved_queued">खर्चा फोन पर सेव — शीट क्यू में जोड़ा गया</string>
+    <string name="kharcha_trashed_queued">खर्चा कचरा में डाला — शीट से रो नहीं हटेगी</string>
+    <string name="kharcha_restored">खर्चा वापस आ गया</string>
+    <string name="kharcha_delete_title">खर्चा कचरा में डालें?</string>
+    <string name="kharcha_delete_body">यह एंट्री शेष में नहीं गिनेगी। शीट से रो कभी नहीं हटेगी।</string>
+    <string name="kharcha_tab_entries">खर्चा और प्राप्ति</string>
+    <string name="kharcha_tab_trash">कचरा (%1$d)</string>
+
+    <!-- Phase 5: Stock (Dawa aur Khad) -->
+    <string name="stock_type_aaya">आया (खरीदा)</string>
+    <string name="stock_type_laga">लगा (इस्तेमाल)</string>
+    <string name="stock_form_new">नई स्टॉक एंट्री</string>
+    <string name="stock_form_edit">स्टॉक एडिट</string>
+    <string name="stock_field_naam">दवा / खाद का नाम</string>
+    <string name="stock_field_matra">मात्रा</string>
+    <string name="stock_field_unit">इकाई</string>
+    <string name="stock_field_rate">रेट (प्रति इकाई, खाली = पता नहीं)</string>
+    <string name="stock_rate_unknown">पता नहीं</string>
+    <string name="stock_health_khatam">खत्म</string>
+    <string name="stock_health_kam">कम</string>
+    <string name="stock_health_theek">ठीक</string>
+    <string name="stock_negative_warning">स्टॉक माइनस में है — पुरानी आया/लगा एंट्री जांचें</string>
+    <string name="stock_label_aaya">आया</string>
+    <string name="stock_label_laga">लगा</string>
+    <string name="stock_label_bacha">बचा</string>
+    <string name="stock_label_laga_cost">लगा खर्चा</string>
+    <string name="stock_label_bacha_value">बची कीमत</string>
+    <string name="stock_section_balance">बचा स्टॉक (FIFO)</string>
+    <string name="stock_section_history">आया / लगा इतिहास</string>
+    <string name="stock_empty">अभी कोई स्टॉक एंट्री नहीं है</string>
+    <string name="stock_error_required">फार्म, नाम और सही मात्रा ज़रूरी हैं</string>
+    <string name="stock_error_insufficient">सिर्फ %1$s बचा है — इससे ज़्यादा लगा सेव नहीं हो सकता</string>
+    <string name="stock_error_unit_mismatch">इकाई अलग है — kg/gram या ltr/ml ही बदलें</string>
+    <string name="stock_saved_demo">डेमो में स्टॉक सेव हुआ</string>
+    <string name="stock_saved_queued">स्टॉक फोन पर सेव — शीट क्यू में जोड़ा गया</string>
+    <string name="stock_trashed_queued">स्टॉक कचरा में डाला — शीट से रो नहीं हटेगी</string>
+    <string name="stock_restored">स्टॉक एंट्री वापस आ गई</string>
+    <string name="stock_delete_title">स्टॉक एंट्री कचरा में डालें?</string>
+    <string name="stock_delete_body">FIFO दोबारा चलेगा। शीट से रो कभी नहीं हटेगी।</string>
+    <string name="stock_set_limit">लिमिट सेट करें</string>
+    <string name="stock_limit_dialog_title">%1$s की कम-स्टॉक लिमिट</string>
+    <string name="stock_limit_hint">जब बचा इससे कम या बराबर हो तो कम दिखेगा (%1$s)</string>
+    <string name="stock_limit_saved">लिमिट सेव हो गई</string>
+    <string name="stock_limit_current">लिमिट: %1$s %2$s</string>
+    <string name="stock_unit_note">kg/gram और ltr/ml आपस में बदलते हैं। पैकेट, बोरी, पीस, डिब्बा अलग ही रहते हैं।</string>
+    <string name="stock_tab_all">सब</string>
+
+    <!-- Phase 5: Low stock notification setting (default OFF) -->
+    <string name="setting_low_stock_notif">कम स्टॉक अलर्ट (नोटिफिकेशन)</string>
+    <string name="setting_low_stock_notif_desc">डिफॉल्ट बंद है। चालू होने पर खत्म/कम दवा की सूचना आएगी।</string>
+    <string name="notif_channel_stock">कम स्टॉक अलर्ट</string>
+    <string name="notif_low_stock_title">स्टॉक कम / खत्म है</string>
+    <string name="notif_low_stock_body">%1$d दवा/खाद कम या खत्म हैं: %2$s</string>
+    <string name="notif_permission_denied">नोटिफिकेशन की इजाज़त नहीं मिली — स्विच बंद रहेगा</string>
+    <string name="cd_add_kharcha">नया खर्चा या प्राप्ति जोड़ें</string>
+    <string name="cd_add_stock">नई स्टॉक एंट्री जोड़ें</string>
+
+    <!-- Phase 6: Jaanch screen -->
+    <string name="jaanch_title">जांच (गलती ढूंढें)</string>
+    <string name="jaanch_settings_desc">पैसा खाली, दोहरा बिल्टी नंबर, कुल अलग, अजीब तारीख, गलत अंक, माइनस स्टॉक</string>
+    <string name="jaanch_summary_issues">%1$d दिक्कत मिली</string>
+    <string name="jaanch_all_clean_title">सब ठीक है!</string>
+    <string name="jaanch_all_clean_body">अभी कोई गलती या अधूरी एंट्री नहीं मिली।</string>
+    <string name="jaanch_fix_action">ठीक करें</string>
+    <string name="jaanch_read_only_note">ऐप अपने आप कुछ नहीं बदलता। हर एंट्री पर "ठीक करें" दबाकर खुद सुधारें।</string>
+    <string name="jaanch_issue_paisa_khaali">पैसा खाली है</string>
+    <string name="jaanch_issue_bilti_no_dohra">बिल्टी नंबर दोहरा है</string>
+    <string name="jaanch_issue_kul_alag">कुल और लाइन का जोड़ अलग</string>
+    <string name="jaanch_issue_ajeeb_tarikh">अजीब तारीख</string>
+    <string name="jaanch_issue_galat_ank">शीट में गलत अंक</string>
+    <string name="jaanch_issue_stock_minus">स्टॉक माइनस में है</string>
+    <string name="jaanch_issue_paisa_khaali_desc">इस बिल्टी की एक या ज़्यादा लाइन में भाव/रकम खाली है।</string>
+    <string name="jaanch_issue_bilti_no_dohra_desc">एक ही फार्म में यह बिल्टी नंबर एक से ज़्यादा बार है।</string>
+    <string name="jaanch_issue_kul_alag_desc">शीट की कुल रकम और लाइन के जोड़ में फर्क है।</string>
+    <string name="jaanch_issue_ajeeb_tarikh_desc">तारीख आने वाले कल की या 1 साल से पुरानी है।</string>
+    <string name="jaanch_issue_galat_ank_desc">शीट के किसी नंबर सेल में अक्षर या गलत अंक है।</string>
+    <string name="jaanch_issue_stock_minus_desc">पुराने बदलाव के बाद इस दवा का स्टॉक 0 से कम हो गया।</string>
+
+    <!-- Phase 6: PDF & Share -->
+    <string name="action_pdf_share">PDF शेयर</string>
+    <string name="action_pdf_print">प्रिंट</string>
+    <string name="pdf_generating">PDF बन रही है...</string>
+    <string name="pdf_error">PDF नहीं बन सकी। दोबारा कोशिश करें।</string>
+    <string name="pdf_demo_watermark">DEMO</string>
+    <string name="pdf_chooser_title">PDF भेजें (WhatsApp / Gmail / Print)</string>
+    <string name="pdf_print_job_name">FarmerBook PDF</string>
+    <string name="pdf_parchi_title">बिल्टी पर्ची</string>
+    <string name="pdf_report_party_title">पार्टी का हिसाब</string>
+    <string name="pdf_report_farm_title">फार्म का हिसाब</string>
+    <string name="pdf_report_maal_title">माल रिपोर्ट</string>
+    <string name="pdf_report_day_title">रोज़ का हिसाब</string>
+    <string name="pdf_report_month_title">महीने का हिसाब</string>
+    <string name="pdf_report_kharcha_title">खर्चा और प्राप्ति रिपोर्ट</string>
+    <string name="pdf_report_stock_title">स्टॉक रिपोर्ट (FIFO)</string>
+    <string name="pdf_filter_label">फ़िल्टर: %1$s</string>
+    <string name="pdf_date_label">तारीख: %1$s</string>
+    <string name="pdf_generated_on">बनी: %1$s</string>
+    <string name="pdf_page_label">पेज %1$d / %2$d</string>
+    <string name="pdf_page_subtotal">इस पेज का जोड़</string>
+    <string name="pdf_grand_total">कुल जोड़</string>
+    <string name="pdf_col_maal">माल</string>
+    <string name="pdf_col_peti">पेटी</string>
+    <string name="pdf_col_wajan">वजन (kg)</string>
+    <string name="pdf_col_rate">भाव</string>
+    <string name="pdf_col_rakam">रकम</string>
+    <string name="pdf_col_name">नाम</string>
+    <string name="pdf_col_entries">बिल्टी</string>
+    <string name="pdf_col_mila">मिला</string>
+    <string name="pdf_col_baaki">बाकी</string>
+    <string name="pdf_col_date">तारीख</string>
+    <string name="pdf_col_farm">फार्म</string>
+    <string name="pdf_col_type">प्रकार</string>
+    <string name="pdf_col_bhag">भाग</string>
+    <string name="pdf_col_detail">विवरण</string>
+    <string name="pdf_col_item">दवा / खाद</string>
+    <string name="pdf_col_aaya">आया</string>
+    <string name="pdf_col_laga">लगा</string>
+    <string name="pdf_col_bacha">बचा</string>
+    <string name="pdf_col_value">कीमत</string>
+    <string name="pdf_col_status">हालत</string>
+    <string name="pdf_empty_rows">इस फ़िल्टर में कोई एंट्री नहीं है।</string>
+    <string name="pdf_maal_no_variety_note">माल रिपोर्ट में वैरायटी और छाट अलग नहीं दिखते।</string>
+    <string name="pdf_parchi_rate_line">भाव: %1$s</string>
+    <string name="pdf_parchi_chhat_tag">छाट</string>
+    <string name="pdf_parchi_advance">एडवांस</string>
+    <string name="pdf_parchi_due">बाकी</string>
+    <string name="pdf_kharcha_shesh">शेष (प्राप्ति - खर्चा)</string>
+    <string name="pdf_kharcha_bikri_note">बिक्री इसमें शामिल नहीं है।</string>
+    <string name="pdf_stock_unknown_rate">पता नहीं</string>
+
+    <!-- Phase 6: Settings Business Branding, Open Sheet, Sync, Backup -->
+    <string name="settings_business_title">व्यापार का नाम और लोगो</string>
+    <string name="settings_business_name_label">व्यापार / मंडी का नाम</string>
+    <string name="settings_business_name_hint">PDF पर्ची और रिपोर्ट के ऊपर यह नाम और लोगो दिखेगा</string>
+    <string name="settings_business_save">नाम सेव करें</string>
+    <string name="settings_business_saved">व्यापार का नाम सेव हो गया</string>
+    <string name="settings_business_logo">लोगो (मर्ज़ी से)</string>
+    <string name="settings_logo_pick">लोगो चुनें</string>
+    <string name="settings_logo_remove">लोगो हटाएं</string>
+    <string name="settings_logo_updated">लोगो अपडेट हो गया</string>
+    <string name="settings_open_sheet">मेरी शीट खोलें</string>
+    <string name="settings_open_sheet_error">शीट लिंक खुल नहीं सका</string>
+    <string name="settings_sync_status_title">सिंक की हालत</string>
+    <string name="settings_sync_status_all_ok">सब डेटा Google Sheet में सुरक्षित है</string>
+    <string name="settings_sync_status_pending">%1$d एंट्री, %2$d फ़ोटो, %3$d टकराव बाकी हैं</string>
+    <string name="settings_sync_status_offline">ऑफलाइन — नेट आने पर अपने आप भेजेगा</string>
+    <string name="settings_backup_title">बैकअप कॉपी</string>
+    <string name="settings_backup_desc">अपनी Google Drive में इस शीट की एक और सुरक्षित कॉपी बनाएं</string>
+    <string name="settings_backup_btn">बैकअप कॉपी बनाएं</string>
+    <string name="settings_backup_success">Drive में बैकअप कॉपी बन गई</string>
+    <string name="settings_backup_failed">बैकअप कॉपी नहीं बन सकी। नेट और इजाज़त जांचें।</string>
+    <string name="settings_backup_demo_note">बैकअप सिर्फ असली Google Sheet मोड में चलता है।</string>
+
+    <!-- Phase 7: Backup isolation, Privacy links & Account Delete -->
+    <string name="sheet_backup_not_allowed">यह बैकअप कॉपी है। ऐप बैकअप कॉपी पर नहीं लिखता — कृपया अपनी असली शीट चुनें।</string>
+    <string name="settings_privacy_policy">गोपनीयता नीति (Privacy Policy)</string>
+    <string name="settings_account_delete_page">अकाउंट डिलीट जानकारी (वेब)</string>
+    <string name="settings_link_open_error">लिंक खुल नहीं सका</string>
+    <string name="settings_revoke_google_hint">Google अकाउंट से अनुमति हटाने के लिए myaccount.google.com/permissions खोलें।</string>
+    <string name="settings_open_google_permissions">Google अनुमतियाँ खोलें</string>
+    <string name="account_delete_card_title">अकाउंट और डेटा हटाएं</string>
+    <string name="account_delete_card_desc">फोन से सारा लोकल डेटा और सेशन मिट जाएगा। Google Drive की शीट और फ़ोटो अलग से पूछकर ही ट्रैश में जाएंगे।</string>
+    <string name="account_delete_btn">अकाउंट डिलीट करें</string>
+    <string name="account_delete_confirm_title">फोन का डेटा मिटाएं?</string>
+    <string name="account_delete_confirm_body">इस फोन से FarmerBook का कैश, पेंडिंग फ़ोटो, व्यापार लोगो और Google लॉगिन हट जाएगा। अगले कदम में हम अलग से पूछेंगे कि Drive की शीट और फ़ोटो रहने दें या ट्रैश में डालें।</string>
+    <string name="account_delete_pending_warning">ध्यान दें: %1$d एंट्री या फ़ोटो अभी शीट में भेजने बाकी हैं! अभी डिलीट करने पर वे अनसेंट एंट्री मिट सकती हैं।</string>
+    <string name="account_delete_confirm_btn">आगे बढ़ें (फोन साफ करें)</string>
+    <string name="account_delete_cancel_btn">रहने दें</string>
+    <string name="account_delete_drive_title">Google Drive की शीट और फ़ोटो का क्या करें?</string>
+    <string name="account_delete_drive_body">डिफ़ॉल्ट: Drive में सुरक्षित रहने दें। अगर आप ट्रैश में डालना चाहते हैं तभी नीचे वाला दूसरा बटन चुनें (30 दिन तक Drive ट्रैश से वापस ला सकते हैं)।</string>
+    <string name="account_delete_drive_keep_default">Drive में रहने दें (सुझावित)</string>
+    <string name="account_delete_drive_trash">शीट और फ़ोटो ट्रैश में डालें</string>
+    <string name="account_delete_in_progress">अकाउंट साफ हो रहा है…</string>
+    <string name="account_delete_done_kept">फोन का डेटा और लॉगिन साफ हो गया। आपकी Drive शीट और फ़ोटो सुरक्षित हैं।</string>
+    <string name="account_delete_done_trashed">फोन का डेटा साफ हो गया और Drive शीट/फ़ोटो ट्रैश में डाल दिए गए।</string>
+    <string name="account_delete_done_trash_partial">फोन का डेटा साफ हो गया, पर कुछ Drive फ़ाइलें ट्रैश में नहीं जा सकीं। Drive खोलकर जांच लें।</string>
+</resources>
